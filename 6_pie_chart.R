@@ -6,7 +6,11 @@ library(ggrepel)
 library(forcats) # reorder the host sequence in the chart
 
 
-dat_ori <- read.csv("monitor_data.csv", header = T)
+# GET WORKING DIRECTORY ---------------------------------------------------
+proj.path <- getwd()
+
+# IMPORT DATA -------------------------------------------------------------
+dat_ori <- read.csv(file.path(proj.path, "monitor_data.csv"), header = T)
 colnames(dat_ori)
 table(dat_ori$Host)
 

@@ -14,11 +14,14 @@ library(ggpubr) # use when combining multiple graphs
 library(tidyr)
 
 
+# -----SET WORKING DIRECTORY ---------------------------------------------------
+proj.path <- getwd()
+
 
 # -----IMPORT DATASET ----------------------------------------------------------
 
 # the "as.is" argument: listed out the data from data type class  
-raw <- read.csv("monitor_data.csv", header = T, as.is = F)
+raw <- read.csv(file.path(proj.path, "monitor_data.csv"), header = T, as.is = F)
 summary(raw)
 
 table(raw$Host) # number of individuals per host group

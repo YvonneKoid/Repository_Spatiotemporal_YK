@@ -1,4 +1,6 @@
-# Load packages
+
+
+# PACKAGES ----------------------------------------------------------------
 library(dplyr)
 library(tidyverse)
 library(ggplot2)
@@ -6,9 +8,12 @@ library(ggpattern)
 library(colorspace)
 library(ggpubr)
 
-#------------------------------------------------------------------------------------------------------------------------------------
+# GET WORKING DIRECTORY ---------------------------------------------------
+proj.path <- getwd()
 
-raw <- read.csv("monitor_data.csv", header = T)
+
+# IMPORT DATA ---------------------------------------------------------
+raw <- read.csv(file.path(proj.path, "monitor_data.csv"), header = T)
 colnames(raw)
 
 # select variables of interest and remove cells with "not epf"

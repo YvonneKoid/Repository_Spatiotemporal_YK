@@ -14,9 +14,12 @@ library(ggplot2)
 library(ggpubr)
 
 
-# IMPORT DATA: "Monitorall.csv" -------------------------------------------
+# GET WORKING DIRECTORY ---------------------------------------------------
+proj.path <- getwd()
 
-monitor.raw <- read.csv("monitor_survival.csv", header = TRUE, as.is = FALSE)
+
+# IMPORT DATA: "Monitorall.csv" -------------------------------------------
+monitor.raw <- read.csv(file.path(proj.path, "monitor_survival.csv"), header = TRUE, as.is = FALSE)
 
 summary(monitor.raw)
 

@@ -5,11 +5,12 @@ library(lme4)
 library(emmeans)
 library(dplyr)
 
+# -----SET WORKING DIRECTORY ---------------------------------------------------
+proj.path <- getwd()
 
-# IMPORT DATA: "Monitorall.csv" -------------------------------------------
 
-monitor.raw <- read.csv("monitor_survival.csv", header = TRUE, as.is = FALSE)
-
+# -----IMPORT DATA: "Monitorall.csv" -------------------------------------------
+monitor.raw <- read.csv(file.path(proj.path, "monitor_survival.csv"), header = TRUE, as.is = FALSE)
 summary(monitor.raw)
 
 # Select variables of interest and clean the data (remove cells with "not epf" and "unknown")

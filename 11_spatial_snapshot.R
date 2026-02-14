@@ -3,7 +3,6 @@
 
 
 # -----PACKAGES ----------------------------------------------------------------
-
 library(spatstat) # for nearest neighbour distance (nndist function)
 library(spatstat.geom)
 library(dplyr)
@@ -16,11 +15,13 @@ library(flextable) # data table for export to words
 library(officer)
 library(broom)
 
+# -----GET WORKING DIRECTORY ---------------------------------------------------
+proj.path <- getwd()
+
 
 # -----IMPORT DATASET ----------------------------------------------------------
-
 # the "as.is" argument: listed out the data from data type class  
-dist.raw <- read.csv("monitor_data.csv", header = T, as.is = F)
+dist.raw <- read.csv(file.path(proj.path, "monitor_data.csv"), header = T, as.is = F)
 
 summary(dist.raw) # data summary
 

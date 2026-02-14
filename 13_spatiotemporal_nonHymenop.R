@@ -10,10 +10,13 @@ library(flextable) # data table for export to words
 library(officer)
 library(broom)
 
-#---------------------------------------------------------------------------------------------------------------------------------------------------------
-# Import data
+# -----SET WORKING DIRECTORY ---------------------------------------------------
+proj.path <- getwd()
+
+
+# IMPORT DATA -------------------------------------------------------------
 # the "as.is" argument: listed out the data from data type class  
-raw1 <- read.csv("monitor_data.csv", header = T, as.is = F)
+raw1 <- read.csv(file.path(proj.path, "monitor_data.csv"), header = T, as.is = F)
 summary(raw1)
 
 table(raw1$Host) # number of individuals per host group
