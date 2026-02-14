@@ -1,0 +1,426 @@
+Quadrat,ID ,Host,Height.cm,x ,z,time_appear,Day1,Day7,Day14,Day30,Day90,Day270,Day298,x1,x7,x14,x30,x90,x270,x298,presence,E_disappear,L_disappear,E_emerge,L_emerge,Host.order,Host.suborder,hostID,Host.condition,Host.notes,Hyperparasites,Fungi.genus,Fungi.species,Fungi.notes
+Y,Y01,ant,43,2,13,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,Polyrhachis,very decayed,no head and decayed gaster,,Ophiocordyceps,Ophiocordyceps sp.,stroma absent
+Y,Y02,ant,41,4,17,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,Polyrhachis ypsilon,,,,Ophiocordyceps,Ophiocordyceps sp.,"stalk is whitish at the tip, greyish at the bottom"
+Y,Y03,ant,32,5,30,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,Polyrhachis ypsilon,,,,Ophiocordyceps,Ophiocordyceps sp.,"stalk is whitish at the tip, greyish at the bottom"
+Y,Y04,ant,18,3,32,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,Polyrhachis,slight decayed,slight decayed at appendages,,Ophiocordyceps,Ophiocordyceps sp.,stroma absent
+Y,Y05,fly,74,4,41,day1,P,P,P,P,AC,AC,AC,1,1,1,1,0,0,0,29,30,90,0,1,Diptera,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+Y,Y06,unknown,22,10,48,day1,P,AC,AC,AC,AC,AC,AC,1,0,0,0,0,0,0,0,1,7,0,1,unknown,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+Y,Y07,ant,27,11,47,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,Polyrhachis,very decayed,leaving only head and part of the thorax and appendages,,Ophiocordyceps,Ophiocordyceps sp.,stroma absent
+Y,Y08,ant,62,20,46,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,Polyrhachis,,,,Ophiocordyceps,Ophiocordyceps sp.,stroma absent
+Y,Y09,ant,42,16,9,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,Colobopsis,,,,Ophiocordyceps,Ophiocordyceps sp.,stroma absent
+Y,Y10,ant,60,4,9,day1,P,P,P,P,P,P,AT,1,1,1,1,1,1,0,269,270,298,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+Y,Y11,ant,65,3,8,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,Colobopsis,very decayed,leaving only gaster and some part of appendages,,Ophiocordyceps,Ophiocordyceps sp.,stroma absent
+Y,Y12,ant,12,20,5,day1,P,P,P,P,P,AT,AT,1,1,1,1,1,0,0,89,90,270,0,1,Hymenoptera,Apocrita,Polyrhachis,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+Y,Y13,hopper,19,22,6,day1,P,P,P,P,P,AL,AL,1,1,1,1,1,0,0,89,90,270,0,1,Hemiptera,Auchenorrhyncha,unknown,no sample,no sample,no,unknown,unknown,no sample
+Y,Y14,unknown,14,29,7,day1,P,P,P,P,AC,AL,AL,1,1,1,1,0,0,0,29,30,90,0,1,unknown,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+Y,Y15,ant,31,30,24,day1,P,P,P,P,P,AT,AT,1,1,1,1,1,0,0,89,90,270,0,1,Hymenoptera,Apocrita,Polyrhachis,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+Y,Y16,ant,26,23,28,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,Polyrhachis,,,,,,
+Y,Y17,ant,47,22,41,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,Polyrhachis ypsilon,,,,Ophiocordyceps,,"stalk is whitish at the tip, greyish at the bottom"
+Y,Y18,ant,31,22,33,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,Polyrhachis,,,,,,
+Y,Y19,ant,39,23,38,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,Polyrhachis,,,,Ophiocordyceps,,stroma absent
+Y,Y20,ant,28,23,48,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,Polyrhachis,,gaster decayed,,Ophiocordyceps,,stroma absent
+Y,Y21,ant,3,35,40,day1,P,P,P,P,P,AC,AC,1,1,1,1,1,0,0,89,90,270,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+Y,Y22,ant,17,37,25,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,Polyrhachis,,gaster decayed,,Ophiocordyceps,,multiple stromata
+Y,Y23,ant,19,37,24,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,Polyrhachis,,,,Ophiocordyceps,,stroma present but no ascoma
+Y,Y24,ant,41,38,27,day1,P,P,P,P,P,AC,AC,1,1,1,1,1,0,0,89,90,270,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+Y,Y25,ant,55,40,25,day1,P,P,P,P,P,P,AC,1,1,1,1,1,1,0,269,270,298,0,1,Hymenoptera,Apocrita,Polyrhachis,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+Y,Y26,ant,53,36,15,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,Polyrhachis,,,,,,
+Y,Y27,ant,28,40,8,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,Polyrhachis ypsilon,,,,Ophiocordyceps,,grey brownish stalk emerge from the head
+Y,Y28,unknown,15,39,4,day1,P,AC,AC,AC,AC,AC,AC,1,0,0,0,0,0,0,0,1,7,0,1,unknown,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+Y,Y29,ant,10,42,10,day1,P,P,P,P,P,P,AL,1,1,1,1,1,1,0,269,270,298,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+Y,Y30,ant,24,49,20,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,unknown,no sample,"very decayed, leaving legs only",no sample,unknown,unknown,no sample
+Y,Y31,ant,41,45,41,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,Polyrhachis,,,,Ophiocordyceps,,stroma present but no ascoma
+Y,Y32,cockroach,113,7,33,day7,-,P,P,AC,AC,AC,AC,no,2,1,0,0,0,0,7,14,30,1,7,Blattodea,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+Y,Y33,hopper,39,9,36,day7,-,P,P,P,AC,AC,AC,no,2,1,1,0,0,0,23,30,90,1,7,Hemiptera,Auchenorrhyncha,unknown,no sample,no sample,no,unknown,unknown,no sample
+Y,Y34,ant,52,28,34,day7,-,P,P,P,P,P,P,no,2,1,1,1,1,1,291,298,Inf,1,7,Hymenoptera,Apocrita,Colobopsis,decayed,slight decayed at gaster,,Ophiocordyceps,,stroma absent
+Y,Y35,ant,24,27,4,day7,-,P,P,P,P,P,P,no,2,1,1,1,1,1,291,298,Inf,1,7,Hymenoptera,Apocrita,Polyrhachis,very decayed,leaving legs only,,no sample,no sample,no sample
+Y,Y36,hopper,24,27,39,day7,-,P,P,P,AC,AC,AC,no,2,1,1,0,0,0,23,30,90,1,7,Hemiptera,Auchenorrhyncha,unknown,no sample,no sample,no,unknown,unknown,no sample
+Y,Y37,fly,22,41,23,day7,-,P,P,AC,AC,AC,AC,no,2,1,0,0,0,0,7,14,30,1,7,Diptera,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+Y,Y38,unknown,29,31,30,day7,-,P,P,AC,AC,AC,AC,no,2,1,0,0,0,0,7,14,30,1,7,unknown,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+Y,Y39,hopper,17,28,37,day7,-,P,P,P,AC,AC,AC,no,2,1,1,0,0,0,23,30,90,1,7,Hemiptera,Auchenorrhyncha,unknown,no sample,no sample,no,unknown,unknown,no sample
+Y,Y40,ant,40,20,2,day7,-,P,P,P,P,P,P,no,2,1,1,1,1,1,291,298,Inf,1,7,Hymenoptera,Apocrita,unknown,no sample,"very decayed, leaving legs only",no sample,unknown,unknown,no sample
+Y,Y41,scale insect/whitefly,12,20,44,day14,-,-,P,P,P,AC,AC,no,no,2,1,1,0,0,76,90,270,7,14,Hemiptera,Sternorrhyncha,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+Y,Y42,cockroach,118,39,45,day14,-,-,P,AC,AC,AC,AC,no,no,2,0,0,0,0,0,14,30,7,14,Blattodea,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+Y,Y43,hopper,46,42,34,day14,-,-,P,P,P,AC,AC,no,no,2,1,1,0,0,76,90,270,7,14,Hemiptera,Auchenorrhyncha,unknown,no sample,no sample,no,unknown,unknown,no sample
+Y,Y44,spider,118,2,34,day14,-,-,P,P,P,AC,AC,no,no,2,1,1,0,0,76,90,270,7,14,Araneae,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+Y,Y45,scale insect/whitefly,15,2,27,day14,-,-,P,P,P,P,P,no,no,2,1,1,1,1,284,298,Inf,7,14,Hemiptera,Sternorrhyncha,unknown,no,no,no,Hypocrella,Hypocrella discoidea 01,
+Y,Y46,scale insect/whitefly,17,7,26,day14,-,-,P,P,P,P,P,no,no,2,1,1,1,1,284,298,Inf,7,14,Hemiptera,Sternorrhyncha,unknown,no,no,no,Hypocrella,Hypocrella discoidea 01,
+Y,Y47,scale insect/whitefly,19,38,29,day14,-,-,P,P,P,AT,AT,no,no,2,1,1,0,0,76,90,270,7,14,Hemiptera,Sternorrhyncha,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+Y,Y48,scale insect/whitefly,10,6,4,day14,-,-,P,P,P,P,P,no,no,2,1,1,1,1,284,298,Inf,7,14,Hemiptera,Sternorrhyncha,unknown,no,no,no,Hypocrella,Hypocrella discoidea 01,x7
+Y,Y49,spider,163,10,42,day30,-,-,-,P,P,AL,AL,no,no,no,2,1,0,0,60,90,270,14,30,Araneae,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+Y,Y50,unknown,152,26,41,day30,-,-,-,P,AC,AC,AC,no,no,no,2,0,0,0,0,30,90,14,30,unknown,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+Y,Y51,hopper,77,45,50,day30,-,-,-,P,P,P,P,no,no,no,2,1,1,1,268,298,Inf,14,30,Hemiptera,Auchenorrhyncha,Cercopoidea sp01,,black wing,no,unknown,unknown,very decayed and no sign of mycelium
+Y,Y52,hopper,105,46,50,day30,-,-,-,P,P,AC,AC,no,no,no,2,1,0,0,60,90,270,14,30,Hemiptera,Auchenorrhyncha,unknown,no sample,no sample,no,unknown,unknown,no sample
+Y,Y53,hopper,18,23,32,day30,-,-,-,P,P,AC,AC,no,no,no,2,1,0,0,60,90,270,14,30,Hemiptera,Auchenorrhyncha,unknown,no sample,no sample,no,unknown,unknown,no sample
+Y,Y54,scale insect/whitefly,12,13,40,day30,-,-,-,P,AC,AC,AC,no,no,no,2,0,0,0,0,30,90,14,30,Hemiptera,Sternorrhyncha,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+Y,Y55,scale insect/whitefly,93,13,34,day30,-,-,-,P,P,AC,AC,no,no,no,2,1,0,0,60,90,270,14,30,Hemiptera,Sternorrhyncha,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+Y,Y56,scale insect/whitefly,97,8,36,day30,-,-,-,P,P,P,P,no,no,no,2,1,1,1,268,298,Inf,14,30,Hemiptera,Sternorrhyncha,unknown,no,no,no,Hypocrella,Hypocrella 03,
+Y,Y57,scale insect/whitefly,182,13,32,day30,-,-,-,P,P,P,P,no,no,no,2,1,1,1,268,298,Inf,14,30,Hemiptera,Sternorrhyncha,unknown,no,no,no,,,
+Y,Y58,scale insect/whitefly,19,5,27,day30,-,-,-,P,P,AC,AC,no,no,no,2,1,0,0,60,90,270,14,30,Hemiptera,Sternorrhyncha,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+Y,Y59,scale insect/whitefly,18,9,26,day30,-,-,-,P,P,P,P,no,no,no,2,1,1,1,268,298,Inf,14,30,Hemiptera,Sternorrhyncha,unknown,no,no,no,unknown,unknown,no sample x5
+Y,Y60,scale insect/whitefly,12,49,28,day30,-,-,-,P,P,AC,AC,no,no,no,2,1,0,0,60,90,270,14,30,Hemiptera,Sternorrhyncha,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+Y,Y61,scale insect/whitefly,20,47,27,day30,-,-,-,P,P,P,P,no,no,no,2,1,1,1,268,298,Inf,14,30,Hemiptera,Sternorrhyncha,unknown,no,no,no,unknown,unknown,no sample (y46)
+Y,Y62,hopper,140,48,25,day30,-,-,-,P,AC,AC,AC,no,no,no,2,0,0,0,0,30,90,14,30,Hemiptera,Auchenorrhyncha,unknown,no sample,no sample,no,unknown,unknown,no sample
+Y,Y63,scale insect/whitefly,8,2,9,day30,-,-,-,P,AC,AC,AC,no,no,no,2,0,0,0,0,30,90,14,30,Hemiptera,Sternorrhyncha,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+Y,Y64,ant,9,3,9,day30,-,-,-,P,P,P,P,no,no,no,2,1,1,1,268,298,Inf,14,30,Hymenoptera,Apocrita,Colobopsis,,,,Ophiocordyceps,,"ascoma present, small, surface is rough with protruded structure"
+Y,Y65,spider,47,5,9,day30,-,-,-,P,P,AC,AC,no,no,no,2,1,0,0,60,90,270,14,30,Araneae,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+Y,Y66,scale insect/whitefly,21,5,6,day30,-,-,-,P,P,AC,AC,no,no,no,2,1,0,0,60,90,270,14,30,Hemiptera,Sternorrhyncha,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+Y,Y67,scale insect/whitefly,12,10,8,day30,-,-,-,P,P,AC,AC,no,no,no,2,1,0,0,60,90,270,14,30,Hemiptera,Sternorrhyncha,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+Y,Y68,scale insect/whitefly,174,16,1,day30,-,-,-,P,P,AC,AC,no,no,no,2,1,0,0,60,90,270,14,30,Hemiptera,Sternorrhyncha,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+Y,Y69,scale insect/whitefly,13,5,10,day30,-,-,-,P,P,P,P,no,no,no,2,1,1,1,268,298,Inf,14,30,Hemiptera,Sternorrhyncha,unknown,no,no,no,unknown,unknown,no sample
+Y,Y70,ant,23,21,8,day30,-,-,-,P,P,P,P,no,no,no,2,1,1,1,268,298,Inf,14,30,Hymenoptera,Apocrita,Polyrhachis,slight decayed,gaster decayed,,Ophiocordcyeps,,stroma absent
+Y,Y71,spider,49,25,7,day30,-,-,-,P,P,AC,AC,no,no,no,2,1,0,0,60,90,270,14,30,Araneae,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+Y,Y72,hopper,18,24,1,day30,-,-,-,P,AC,AC,AC,no,no,no,2,0,0,0,0,30,90,14,30,Hemiptera,Auchenorrhyncha,unknown,no sample,no sample,no,unknown,unknown,no sample
+Y,Y73,scale insect/whitefly,21,50,4,day30,-,-,-,P,P,P,P,no,no,no,2,1,1,1,268,298,Inf,14,30,Hemiptera,Sternorrhyncha,unknown,no,no,no,,,
+Y,Y80,ant,20,34,45,day90,-,-,-,-,P,P,P,no,no,no,no,2,1,1,208,298,Inf,30,90,Hymenoptera,Apocrita,Polyrhachis,slight decayed,"decayed appendages, gaster, and some part of thorax",,Ophiocordyceps,,stroma absent
+Y,Y81,scale insect/whitefly,14,44,43,day90,-,-,-,-,P,P,AC,no,no,no,no,2,1,0,180,270,298,30,90,Hemiptera,Sternorrhyncha,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+Y,Y82,spider,95,42,43,day90,-,-,-,-,P,AC,AC,no,no,no,no,2,0,0,0,90,270,30,90,Araneae,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+Y,Y83,spider,97,43,50,day90,-,-,-,-,P,AC,AC,no,no,no,no,2,0,0,0,90,270,30,90,Araneae,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+Y,Y84,scale insect/whitefly,18,44,40,day90,-,-,-,-,P,AC,AC,no,no,no,no,2,0,0,0,90,270,30,90,Hemiptera,Sternorrhyncha,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+Y,Y85,mosquito,16,47,33,day90,-,-,-,-,P,AC,AC,no,no,no,no,2,0,0,0,90,270,30,90,Diptera,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+Y,Y86,scale insect/whitefly,102,50,43,day90,-,-,-,-,P,AC,AC,no,no,no,no,2,0,0,0,90,270,30,90,Hemiptera,Sternorrhyncha,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+Y,Y87,spider,59,42,30,day90,-,-,-,-,P,AC,AC,no,no,no,no,2,0,0,0,90,270,30,90,Araneae,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+Y,Y88,scale insect/whitefly,21,44,30,day90,-,-,-,-,P,P,P,no,no,no,no,2,1,1,208,298,Inf,30,90,Hemiptera,Sternorrhyncha,unknown,no,no,no,,,
+Y,Y89,scale insect/whitefly,9,23,34,day90,-,-,-,-,P,AL,AL,no,no,no,no,2,0,0,0,90,270,30,90,Hemiptera,Sternorrhyncha,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+Y,Y90,spider ,95,12,35,day90,-,-,-,-,P,AT,AT,no,no,no,no,2,0,0,0,90,270,30,90,Araneae,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+Y,Y91,scale insect/whitefly,63,9,37,day90,-,-,-,-,P,P,P,no,no,no,no,2,1,1,208,298,Inf,30,90,Hemiptera,Sternorrhyncha,unknown,no,no,no,,,
+Y,Y92,scale insect/whitefly,83,9,33,day90,-,-,-,-,P,P,AC,no,no,no,no,2,1,0,180,270,298,30,90,Hemiptera,Sternorrhyncha,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+Y,Y93,scale insect/whitefly,61,6,33,day90,-,-,-,-,P,P,P,no,no,no,no,2,1,1,208,298,Inf,30,90,Hemiptera,Sternorrhyncha,unknown,no,no,no,,,
+Y,Y94,scale insect/whitefly,161,10,29,day90,-,-,-,-,P,P,P,no,no,no,no,2,1,1,208,298,Inf,30,90,Hemiptera,Sternorrhyncha,unknown,no sample,no,no,unknown,unknown,no sample
+Y,Y95,scale insect/whitefly,149,11,24,day90,-,-,-,-,P,AC,AC,no,no,no,no,2,0,0,0,90,270,30,90,Hemiptera,Sternorrhyncha,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+Y,Y96,scale insect/whitefly,11,29,29,day90,-,-,-,-,P,AC,AC,no,no,no,no,2,0,0,0,90,270,30,90,Hemiptera,Sternorrhyncha,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+Y,Y97,scale insect/whitefly,17,28,29,day90,-,-,-,-,P,P,P,no,no,no,no,2,1,1,208,298,Inf,30,90,Hemiptera,Sternorrhyncha,unknown,no,no,no,Hypocrella,Hypocrella discoidea 01,
+Y,Y98,scale insect/whitefly,7,31,27,day90,-,-,-,-,P,AC,AC,no,no,no,no,2,0,0,0,90,270,30,90,Hemiptera,Sternorrhyncha,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+Y,Y99,scale insect/whitefly,6,47,28,day90,-,-,-,-,P,AC,AC,no,no,no,no,2,0,0,0,90,270,30,90,Hemiptera,Sternorrhyncha,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+Y,Y100,mosquito,9,48,28,day90,-,-,-,-,P,AC,AC,no,no,no,no,2,0,0,0,90,270,30,90,Diptera,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+Y,Y101,scale insect/whitefly,58,27,16,day90,-,-,-,-,P,P,P,no,no,no,no,2,1,1,208,298,Inf,30,90,Hemiptera,Sternorrhyncha,unknown,no,no,no,,unknown x3,no sample
+Y,Y102,unknown,102,2,4,day90,-,-,-,-,P,AC,AC,no,no,no,no,2,0,0,0,90,270,30,90,unknown,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+Y,Y103,mosquito,8,33,7,day90,-,-,-,-,P,AC,AC,no,no,no,no,2,0,0,0,90,270,30,90,Diptera,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+Y,Y104,ant,24,45,6,day90,-,-,-,-,P,P,P,no,no,no,no,2,1,1,208,298,Inf,30,90,Hymenoptera,Apocrita,unknown (Formicodae),very decayed,leaving only legs,,Ophiocordyceps?,,stroma absent
+Y,Y105,ant,34,5,10,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Hymenoptera,Apocrita,Polyrhachis,,,,Ophiocordyceps,,"ascoma present, rough surface, small protruded structures"
+Y,Y106,scale insect/whitefly,15,9,18,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Hemiptera,Sternorrhyncha,unknown,no,no,no sample,,x13,no sample
+Y,Y107,ant,57,6,26,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Hymenoptera,Apocrita,Polyrhachis,,,,Ophiocordyceps,,stroma absent
+Y,Y108,ant,11,1,36,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Hymenoptera,Apocrita,Colobopsis,no,still in a very good condition,,Ophiocordyceps,,stroma present but no ascoma
+Y,Y109,ant,34,16,47,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Hymenoptera,Apocrita,Colobopsis,no,still in a very good condition,,Ophiocordyceps,,stroma present but no ascoma
+Y,Y110,spider,89,22,39,day270,-,-,-,-,-,P,AC,no,no,no,no,no,2,0,0,270,298,90,270,Araneae,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+Y,Y111,scale insect/whitefly,4,42,40,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Hemiptera,Sternorrhyncha,unknown,no,no,no,,,
+Y,Y112,spider,113,41,23,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Araneae,unknown,unknown,no,no,no,Gibellula,Gibellula sp06,"single synnema with conidiospore, tip is not bulbed"
+Y,Y113,ant,14,42,12,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Hymenoptera,Apocrita,Polyrhachis,no,no,no,Ophiocordyceps,Ophiocordyceps sp.,ascoma is black with very uneven surface (protruded with structures)
+Y,Y114,hopper,74,50,7,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Hemiptera,Auchenorrhyncha,unknown,no,"yellow wings, whitish patch-pattern with rusty red dashed outerline",no,Torrubiella morph,Torrubiella 04 (Verticillium),"whitish mycelium, two synnemata"
+Y,Y115,spider,74,50,6,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Araneae,unknown,unknown,,black appendages,,Gibellula,Gibellula sp05,"single synnema with conidiospres, the tip is bulbed"
+Y,Y116,hopper,18,41,6,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Hemiptera,Auchenorrhyncha,unknown,,dark brown wings with light brown patches,no,Verticillium morph,Verticillium sp03,
+Y,Y117,ant,23,41,2,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Hymenoptera,Apocrita,unknown,no sample,"very decayed, leaving gaster and legs ",no sample,unknown,unknown,no sample
+Y,Y118,hopper,98,32,1,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Hemiptera,Auchenorrhyncha,Cercopidea sp01,,black wings,no,Verticillium ,Verticillium sp01,"yellow mycelium with orange perithecia, V. hemipterigenum (asexual); Torrubiella hemipterigena (sexual)"
+Y,Y119,scale insect/whitefly,115,31,5,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Hemiptera,Sternorrhyncha,unknown,no sample,no,no sample,unknown,unknown,no sample
+Y,Y120,spider,108,31,8,day270,-,-,-,-,-,P,AC,no,no,no,no,no,2,0,0,270,298,90,270,Araneae,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+Y,Y121,scale insect/whitefly,111,35,10,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Hemiptera,Sternorrhyncha,unknown,no,no,no sample,unknown,unknown,no sample
+Y,Y122,ant,13,40,8,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Hymenoptera,Apocrita,Colobopsis,slight decayed,slight decayed at gaster and thorax,yes,Ophiocordyceps,,stroma present but no ascoma
+Y,Y123,scale insect/whitefly,16,40,15,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Hemiptera,Sternorrhyncha,unknown,no,no,no,,,
+Y,Y124,ant,68,32,43,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Hymenoptera,Apocrita,Polyrhachis,,,,Ophiocordyceps,,ascoma is black with very uneven surface (protruded with structures)
+Y,Y125,scale insect/whitefly,64,36,44,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Hemiptera,Sternorrhyncha,unknown,no sample,no,no sample,unknown,unknown,"no sample; refer y93, y46"
+Y,Y126,spider,164,41,44,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Araneae,unknown,unknown,no,no,no,Gibellula,Gibellula sp03,"yellow mycelium covered body, single synnemata with blub-like tip, conidiospore present"
+Y,Y127,scale insect/whitefly,19,27,43,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Hemiptera,Sternorrhyncha,unknown,no,no,no sample,unknown,unknown,"no sample, x3, y46"
+Y,Y128,hopper,123,23,5,day270,-,-,-,-,-,P,AC,no,no,no,no,no,2,0,0,270,298,90,270,Hemiptera,Auchenorrhyncha,unknown,no sample,no sample,no,unknown,unknown,no sample
+Y,Y129,ant,32,19,16,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Hymenoptera,Apocrita,Polyrhachis,,,,Ophiocordyceps,,ascoma is black with very uneven surface (protruded with structures)
+Y,Y130,scale insect/whitefly,5,NA,NA,day298,-,-,-,-,-,-,P,no,no,no,no,no,no,2,0,298,Inf,270,298,Hemiptera,Sternorrhyncha,unknown,no,no,no,Hypocrella,Hypocrella discoidea 01,
+Y,Y131,ant,18,NA,NA,day298,-,-,-,-,-,-,P,no,no,no,no,no,no,2,0,298,Inf,270,298,Hymenoptera,Apocrita,Polyrhachis lilianae?,,,,Ophiocordyceps,,stroma present but no ascoma
+Y,Y132,scale insect/whitefly,93,NA,NA,day298,-,-,-,-,-,-,P,no,no,no,no,no,no,2,0,298,Inf,270,298,Hemiptera,Sternorrhyncha,unknown,no,no,no,Hypocrella,Hypocrella discoidea 02,
+Y,Y133,scale insect/whitefly,115,NA,NA,day298,-,-,-,-,-,-,P,no,no,no,no,no,no,2,0,298,Inf,270,298,Hemiptera,Sternorrhyncha,unknown,no,no,no,Hypocrella,Hypocrella discoidea 02,
+Y,Y134,scale insect/whitefly,126,NA,NA,day298,-,-,-,-,-,-,P,no,no,no,no,no,no,2,0,298,Inf,270,298,Hemiptera,Sternorrhyncha,unknown,no,no,no,Hypocrella,Hypocrella discoidea 02,
+Y,Y135,ant,13,NA,NA,day298,-,-,-,-,-,-,P,no,no,no,no,no,no,2,0,298,Inf,270,298,Hymenoptera,Apocrita,Colobopsis,slight decayed,slight decayed at gaster,,Ophiocordyceps,Ophiocordyceps sp.,stroma present but no ascoma
+Y,Y136,spider,162,NA,NA,day298,-,-,-,-,-,-,P,no,no,no,no,no,no,2,0,298,Inf,270,298,Araneae,unknown,unknown,,,,Gibellula,Gibellula sp02,
+Y,Y137,ant,9,NA,NA,day298,-,-,-,-,-,-,P,no,no,no,no,no,no,2,0,298,Inf,270,298,Hymenoptera,Apocrita,unknown,no sample,"very decayed, leaving only legs, bite on tree bark",no sample,Ophiocordyceps,Ophiocordyceps sp.,no sample
+Y,Y138,scale insect/whitefly,19,NA,NA,day298,-,-,-,-,-,-,P,no,no,no,no,no,no,2,0,298,Inf,270,298,Hemiptera,Sternorrhyncha,unknown,no,no,no sample,unknown,unknown,"no sample, y46"
+Y,Y139,spider,56,NA,NA,day298,-,-,-,-,-,-,P,no,no,no,no,no,no,2,0,298,Inf,270,298,Araneae,unknown,unknown,no,black and yellow appendages,no,Gibellula,Gibellula sp06,"single synnema with conidiospore, tip is not bulbed"
+Y,Y140,spider,154,NA,NA,day298,-,-,-,-,-,-,P,no,no,no,no,no,no,2,0,298,Inf,270,298,Araneae,unknown,unknown,no,,no,Gibellula,Gibellula sp02,
+Y,Y141,ant,18,NA,NA,day298,-,-,-,-,-,-,P,no,no,no,no,no,no,2,0,298,Inf,270,298,Hymenoptera,Apocrita,Polyrhachis,no sample,bite on tree bark,no sample,Ophiocordyceps,no sample,no sample
+Y,Y142,ant,17,NA,NA,day298,-,-,-,-,-,-,P,no,no,no,no,no,no,2,0,298,Inf,270,298,Hymenoptera,Apocrita,Polyrhachis ypsilon,,,,Ophiocordyceps,,two grey-brownish stalks emerge from the host head
+V,V01,ant,72,6,45,day1,P,P,P,P,P,AL,AL,1,1,1,1,1,0,0,89,90,270,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+V,V02,ant,76,12,46,day1,P,P,P,P,P,AC,AC,1,1,1,1,1,0,0,89,90,270,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+V,V03,ant,95,11,45,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,unknown,no sample,"very decayed, leaving only legs",no sample,unknown,unknown,no sample
+V,V04,ant,121,12,44,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,Colobopsis,very decayed,leaving only head and some part of thorax and legs,no,Ophiocordyceps,,stroma absent
+V,V05,ant,53,45,42,day1,P,P,P,P,P,AL,AL,1,1,1,1,1,0,0,89,90,270,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+V,V06,ant,24,19,36,day1,P,P,P,P,P,AC,AC,1,1,1,1,1,0,0,89,90,270,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+V,V07,ant,21,18,32,day1,P,P,P,AC,AC,AC,AC,1,1,1,0,0,0,0,13,14,30,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+V,V08,ant,47,17,40,day1,P,P,P,P,P,AC,AC,1,1,1,1,1,0,0,89,90,270,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+V,V09,fly,35,2,30,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Diptera,unknown,unknown,no,no,no,unknown,unknown,no
+V,V10,ant,11,8,29,day1,P,P,P,P,AC,AC,AC,1,1,1,1,0,0,0,29,30,90,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+V,V11,hopper,152,15,27,day1,P,P,P,P,P,AC,AC,1,1,1,1,1,0,0,89,90,270,0,1,Hemiptera,Auchenorrhyncha,unknown,no sample,no sample,no,unknown,unknown,no sample
+V,V12,ant,14,17,28,day1,P,P,P,P,AC,AC,AC,1,1,1,1,0,0,0,29,30,90,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+V,V13,ant,17,18,28,day1,P,P,P,P,AC,AC,AC,1,1,1,1,0,0,0,29,30,90,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+V,V14,ant,21,19,24,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,unknown,no sample,"very decayed, leaving only legs",no sample,unknown,unknown,no sample
+V,V15,ant,4,24,29,day1,P,P,P,P,P,AL,AL,1,1,1,1,1,0,0,89,90,270,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+V,V16,unknown,166,2,42,day1,P,P,P,P,AC,AC,AC,1,1,1,1,0,0,0,29,30,90,0,1,unknown,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+V,V17,ant,30,50,50,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,Polyrhachis,slight decayed,slight decayed at the gaster,no,Ophiocordyceps,,stroma absent
+V,V18,ant,13,47,14,day1,P,P,P,P,AC,AC,AC,1,1,1,1,0,0,0,29,30,90,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+V,V19,ant,22,45,15,day1,P,P,P,P,P,AL,AL,1,1,1,1,1,0,0,89,90,270,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+V,V20,ant,13,36,11,day1,P,P,CF,CF,CF,CF,CF,1,1,0,0,0,0,0,6,7,14,0,1,Hymenoptera,Apocrita,Colobopsis,no sample,still in a very good condition,no sample,Ophiocordyceps,Ophiocordyceps sp.,stroma present with fruiting body
+V,V21,ant,16,17,18,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,Ants,very decayed,leaving head and thorax,,Ophiocordyceps,,stroma absent
+V,V22,ant,62,15,15,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,Colobopsis,slight decayed,slight decayed at the gaster,no,Ophiocordyceps,,stroma absent
+V,V23,spider,117,4,22,day1,P,P,P,AC,AC,AC,AC,1,1,1,0,0,0,0,13,14,30,0,1,Araneae,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+V,V24,spider,123,7,17,day1,P,P,P,P,P,AC,AC,1,1,1,1,1,0,0,89,90,270,0,1,Araneae,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+V,V25,unknown,150,6,16,day1,P,AC,AC,AC,AC,AC,AC,1,0,0,0,0,0,0,0,1,7,0,1,unknown,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+V,V26,unknown,40,2,2,day1,P,P,P,P,AC,AC,AC,1,1,1,1,0,0,0,29,30,90,0,1,unknown,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+V,V27,ant,19,13,1,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,unknown,,very decayed,,unknown,unknown,
+V,V28,ant,30,23,2,day1,P,P,P,AC,AC,AC,AC,1,1,1,0,0,0,0,13,14,30,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+V,V29,ant,64,29,6,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,Colobopsis,no,still in a very good condition,no,Ophiocordyceps,,stroma absent
+V,V30,unknown,76,30,6,day1,P,P,P,P,P,AC,AC,1,1,1,1,1,0,0,89,90,270,0,1,unknown,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+V,V31,unknown,73,30,5,day1,P,P,P,P,P,AC,AC,1,1,1,1,1,0,0,89,90,270,0,1,unknown,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+V,V32,unknown,164,34,10,day1,P,P,P,P,AC,AC,AC,1,1,1,1,0,0,0,29,30,90,0,1,unknown,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+V,V33,ant,24,35,8,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,Colobopsis,decayed,decayed gaster,no,Ophiocordyceps,,stroma absent
+V,V34,not epf,16,32,6,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf,NA,NA,NA,NA,NA,NA,NA,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf
+V,V35,ant,17,1,4,day1,P,P,P,P,AC,AC,AC,1,1,1,1,0,0,0,29,30,90,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+V,V36,ant,11,45,8,day1,P,P,P,P,P,AL,AL,1,1,1,1,1,0,0,89,90,270,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+V,V37,ant,13,45,10,day1,P,P,P,P,P,AL,AL,1,1,1,1,1,0,0,89,90,270,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+V,V38,ant,8,44,6,day1,P,P,P,P,AC,AC,AC,1,1,1,1,0,0,0,29,30,90,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+V,V39,ant,17,44,6,day1,P,P,P,P,AC,AC,AC,1,1,1,1,0,0,0,29,30,90,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+V,V40,ant,16,46,7,day1,P,P,P,P,P,AC,AC,1,1,1,1,1,0,0,89,90,270,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+V,V41,unknown,41,39,49,day7,-,P,P,P,AC,AC,AC,no,2,1,1,0,0,0,23,30,90,1,7,unknown,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+V,V42,spider,134,28,39,day7,-,P,P,P,P,AC,AC,no,2,1,1,1,0,0,83,90,270,1,7,Araneae,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+V,V43,unknown,29,16,16,day7,-,P,P,AC,AC,AC,AC,no,2,1,0,0,0,0,7,14,30,1,7,unknown,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+V,V44,hopper,46,12,4,day7,-,P,P,P,AC,AC,AC,no,2,1,1,0,0,0,23,30,90,1,7,Hemiptera,Auchenorrhyncha,unknown,no sample,no sample,no,Verticillium,Verticillium sp03,yellowish mycelium cover the host body
+V,V45,unknown,168,36,9,day7,-,P,P,P,P,AC,AC,no,2,1,1,1,0,0,83,90,270,1,7,unknown,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+V,V46,not epf,172,35,9,not epf,-,not epf,not epf,not epf,not epf,not epf,not epf,NA,NA,NA,NA,NA,NA,NA,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf
+V,V47,unknown,6,45,10,day7,-,P,AC,AC,AC,AC,AC,no,2,0,0,0,0,0,0,7,14,1,7,unknown,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+V,V48,unknown,82,45,7,day7,-,P,P,P,P,AL,AL,no,2,1,1,1,0,0,83,90,270,1,7,unknown,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+V,V49,not epf,19,50,7,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf,NA,NA,NA,NA,NA,NA,NA,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf
+V,V50,ant,18,44,14,day7,-,P,P,P,AL,AL,AL,no,2,1,1,0,0,0,23,30,90,1,7,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+V,V51,hopper,30,5,29,day14,-,-,P,P,AC,AC,AC,no,no,2,1,0,0,0,16,30,90,7,14,Hemiptera,Auchenorrhyncha,unknown,no sample,no sample,no,unknown,unknown,no sample
+V,V52,ant,125,16,25,day14,-,-,P,P,P,P,P,no,no,2,1,1,1,1,284,298,Inf,7,14,Hymenoptera,Apocrita,Colobopsis,decayed,decayed gaster and part of thorax and legs,no,Ophiocordyceps,,stroma absent
+V,V53,unknown,50,40,28,day14,-,-,P,P,P,AC,AC,no,no,2,1,1,0,0,76,90,270,7,14,unknown,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+V,V54,spider,31,48,21,day14,-,-,P,P,AC,AC,AC,no,no,2,1,0,0,0,16,30,90,7,14,Araneae,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+V,V55,scale insect/whitefly,200,37,10,day14,-,-,P,P,P,AC,AC,no,no,2,1,1,0,0,76,90,270,7,14,Hemiptera,Sternorrhyncha,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+V,V56,unknown,8,17,6,day14,-,-,P,AC,AC,AC,AC,no,no,2,0,0,0,0,0,14,30,7,14,unknown,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+V,V57,ant,43,13,5,day14,-,-,P,P,AL,AL,AL,no,no,2,1,0,0,0,16,30,90,7,14,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+V,V58,ant,73,10,8,day14,-,-,P,P,P,P,P,no,no,2,1,1,1,1,284,298,Inf,7,14,Hymenoptera,Apocrita,Colobopsis,decayed,decayed gaster and part of thorax and legs,no,Ophiocordyceps,,stroma absent
+V,V59,unknown,50,8,5,day14,-,-,P,P,P,AC,AC,no,no,2,1,1,0,0,76,90,270,7,14,unknown,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+V,V60,scale insect/whitefly,143,3,41,day30,-,-,-,P,P,AC,AC,no,no,no,2,1,0,0,60,90,270,14,30,Hemiptera,Sternorrhyncha,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+V,V61,scale insect/whitefly,125,35,38,day30,-,-,-,P,P,AC,AC,no,no,no,2,1,0,0,60,90,270,14,30,Hemiptera,Sternorrhyncha,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+V,V62,scale insect/whitefly,114,33,38,day30,-,-,-,P,P,AC,AC,no,no,no,2,1,0,0,60,90,270,14,30,Hemiptera,Sternorrhyncha,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+V,V63,scale insect/whitefly,111,3,24,day30,-,-,-,P,P,AC,AC,no,no,no,2,1,0,0,60,90,270,14,30,Hemiptera,Sternorrhyncha,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+V,V64,spider,50,47,32,day30,-,-,-,P,AC,AC,AC,no,no,no,2,0,0,0,0,30,90,14,30,Araneae,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+V,V65,spider,187,38,19,day30,-,-,-,P,AC,AC,AC,no,no,no,2,0,0,0,0,30,90,14,30,Araneae,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+V,V66,scale insect/whitefly,38,6,8,day30,-,-,-,P,P,AC,AC,no,no,no,2,1,0,0,60,90,270,14,30,Hemiptera,Sternorrhyncha,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+V,V67,hopper,35,6,2,day30,-,-,-,P,P,AC,AC,no,no,no,2,1,0,0,60,90,270,14,30,Hemiptera,Auchenorrhyncha,unknown,no sample,no sample,no,unknown,unknown,no sample
+V,V68,spider,18,4,1,day30,-,-,-,P,P,AC,AC,no,no,no,2,1,0,0,60,90,270,14,30,Araneae,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+V,V69,scale insect/whitefly,50,9,5,day30,-,-,-,P,P,P,P,no,no,no,2,1,1,1,268,298,Inf,14,30,Hemiptera,Sternorrhyncha,unknown,no,no,no,Hypocrella,Hypocrella 04,
+V,V70,scale insect/whitefly,33,30,3,day30,-,-,-,P,P,P,P,no,no,no,2,1,1,1,268,298,Inf,14,30,Hemiptera,Sternorrhyncha,unknown,no,no,no,Hypocrella,Hypocrella discoidea 02,
+V,V71,scale insect/whitefly,11,10,42,day90,-,-,-,-,P,AC,AC,no,no,no,no,2,0,0,0,90,270,30,90,Hemiptera,Sternorrhyncha,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+V,V72,scale insect/whitefly,154,20,48,day90,-,-,-,-,P,P,P,no,no,no,no,2,1,1,208,298,Inf,30,90,Hemiptera,Sternorrhyncha,unknown,no,no,no,,,
+V,V73,scale insect/whitefly,157,31,48,day90,-,-,-,-,P,P,P,no,no,no,no,2,1,1,208,298,Inf,30,90,Hemiptera,Sternorrhyncha,unknown,no,no,no,,Moelleriella sp02,
+V,V73a,scale insect/whitefly,157,31,48,day90,-,-,-,-,P,P,P,no,no,no,no,2,1,1,208,298,Inf,30,90,Hemiptera,Sternorrhyncha,unknown,no,no,no,,Moelleriella sp02,
+V,V74,ant,7,45,31,day90,-,-,-,-,P,AC,AC,no,no,no,no,2,0,0,0,90,270,30,90,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+V,V75,scale insect/whitefly,56,35,40,day90,-,-,-,-,P,AC,AC,no,no,no,no,2,0,0,0,90,270,30,90,Hemiptera,Sternorrhyncha,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+V,V76,scale insect/whitefly,150,34,41,day90,-,-,-,-,P,P,AT,no,no,no,no,2,1,0,180,270,298,30,90,Hemiptera,Sternorrhyncha,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+V,V77,scale insect/whitefly,154,4,31,day90,-,-,-,-,P,P,P,no,no,no,no,2,1,1,208,298,Inf,30,90,Hemiptera,Sternorrhyncha,unknown,no,no,no,,Moelleriella sp02,
+V,V78,moth,142,3,22,day90,-,-,-,-,P,P,P,no,no,no,no,2,1,1,208,298,Inf,30,90,Lepidoptera,unknown,unknown,no,no,no,unknown,unknown,
+V,V79,scale insect/whitefly,144,6,22,day90,-,-,-,-,P,P,AC,no,no,no,no,2,1,0,180,270,298,30,90,Hemiptera,Sternorrhyncha,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+V,V80,scale insect/whitefly,157,25,29,day90,-,-,-,-,P,P,P,no,no,no,no,2,1,1,208,298,Inf,30,90,Hemiptera,Sternorrhyncha,unknown,no,no,no,Hypocrella,Hypocrella sp07,
+V,V81,ant,9,49,22,day90,-,-,-,-,P,AL,AL,no,no,no,no,2,0,0,0,90,270,30,90,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+V,V82,moth,16,15,16,day90,-,-,-,-,P,P,AC,no,no,no,no,2,1,0,180,270,298,30,90,Lepidoptera,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+V,V83,ant,46,14,19,day90,-,-,-,-,P,AC,AC,no,no,no,no,2,0,0,0,90,270,30,90,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+V,V84,unknown,154,4,15,day90,-,-,-,-,P,AC,AC,no,no,no,no,2,0,0,0,90,270,30,90,unknown,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+V,V85,spider,39,9,5,day90,-,-,-,-,P,AC,AC,no,no,no,no,2,0,0,0,90,270,30,90,Araneae,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+V,V86,ant,16,50,7,day90,-,-,-,-,P,P,P,no,no,no,no,2,1,1,208,298,Inf,30,90,Hymenoptera,Apocrita,Colobopsis,decayed,leaving only head and thorax,no,Ophiocordyceps,,stroma present but no ascoma
+V,V87,scale insect/whitefly,86,46,8,day90,-,-,-,-,P,P,P,no,no,no,no,2,1,1,208,298,Inf,30,90,Hemiptera,Sternorrhyncha,unknown,no,no,no,,Moelleriella sp02,
+V,V88,spider,112,9,39,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Araneae,unknown,unknown,no,no,no,,Cordycipitaceae sp04,
+V,V89,hopper,97,5,17,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Hemiptera,Auchenorrhyncha,unknown,,no,no,Verticillium ,Verticillium sp03,"yellow mycelium covered host body, single synnema"
+V,V90,ant,90,2,2,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Hymenoptera,Apocrita,Polyrhachis,,,,Ophiocordyceps,,"ascoma present, black, rough surface with protruded structure"
+V,V91,ant,23,11,9,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Hymenoptera,Apocrita,Colobopsis,slight decayed,slight decayed at gaster and legs,no,Ophiocordyceps,,stroma present but no ascoma
+V,V92,ant,72,16,17,day270,-,-,-,-,-,P,GONE,no,no,no,no,no,2,0,0,270,298,90,270,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+V,V93,not epf,23,15,16,not epf,-,-,-,-,-,not epf,not epf,NA,NA,NA,NA,NA,NA,NA,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf
+V,V94,ant,17,12,32,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Hymenoptera,Apocrita,Colobopsis,slight decayed,slight decayed at gaster,no,Ophiocordyceps,,"ascoma present, bronze color ascoma, rough protruded structures"
+V,V95,scale insect/whitefly,86,19,50,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Hemiptera,Sternorrhyncha,unknown,no,no,no,Aschersonia,Aschersonia morph,
+V,V96,ant,18,12,50,day270,-,-,-,-,-,P,AC,no,no,no,no,no,2,0,0,270,298,90,270,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+V,V97,ant,161,30,41,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Hymenoptera,Apocrita,Colobopsis,no,still in a very good condition,no,Ophiocordyceps,,"ascoma present, bronze color ascoma, rough protruded structures"
+V,V98,ant,165,30,40,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Hymenoptera,Apocrita,Colobopsis,no,still in a very good condition,no,Ophiocordyceps,,stroma present but no ascoma
+V,V99,ant,28,32,10,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Hymenoptera,Apocrita,Colobopsis,very decayed,half of the body decayed horizontally,no,Ophiocordyceps,,stroma absent
+V,V100,moth,48,33,17,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Lepidoptera,unknown,unknown,no,grey and orange scaled wings,no,Akanthomyces,Akanthomyces morph,"two extra long synnemata, and multiple small synnemata on host body"
+V,V101,hopper,25,33,13,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Hemiptera,Auchenorrhyncha,unknown,,no,no,Verticillium ,Verticillium sp03,"yellow mycelium covered host body, single synnema"
+V,V102,ant,49,48,33,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Hymenoptera,Apocrita,Polyrhachis,no,still in a very good condition,,Ophiocordyceps,,stroma present but no ascoma
+V,V103,ant,5,2,2,day270,-,-,-,-,-,P,AC,no,no,no,no,no,2,0,0,270,298,90,270,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+V,V104,ant,34,NA,NA,day298,-,-,-,-,-,-,P,no,no,no,no,no,no,2,0,298,Inf,270,298,Hymenoptera,Apocrita,Colobopsis,decayed,decayed gaster and part of legs,no,Ophiocordyceps,,stroma absent
+V,V105,ant,22,NA,NA,day298,-,-,-,-,-,-,P,no,no,no,no,no,no,2,0,298,Inf,270,298,Hymenoptera,Apocrita,Colobopsis,no,still in a very good condition,no,Ophiocordyceps,,stroma present but no ascoma
+V,V106,scale insect/whitefly,126,NA,NA,day298,-,-,-,-,-,-,P,no,no,no,no,no,no,2,0,298,Inf,270,298,Hemiptera,Sternorrhyncha,unknown,no,no,no,Moelleriella,Moelleriella 02,
+V,V107,scale insect/whitefly,157,NA,NA,day298,-,-,-,-,-,-,P,no,no,no,no,no,no,2,0,298,Inf,270,298,Hemiptera,Sternorrhyncha,unknown,no,no,no,Moelleriella,Moelleriella 02,"two newly emerge synnemata,  yellowish mycelium cover the host body "
+V,V108,hopper,61,NA,NA,day298,-,-,-,-,-,-,P,no,no,no,no,no,no,2,0,298,Inf,270,298,Hemiptera,Auchenorrhyncha,unknown,,brown and yellow wings,no,Verticillium ,Verticillium sp02,yellow mycelium covered body with 2 synnemata
+V,V109,ant,39,NA,NA,day298,-,-,-,-,-,-,P,no,no,no,no,no,no,2,0,298,Inf,270,298,Hymenoptera,Apocrita,Colobopsis,slight decayed,slight decayed at gaster,,Ophiocordyceps,,stroma present but no ascoma
+V,V110,scale insect/whitefly,44,NA,NA,day298,-,-,-,-,-,-,P,no,no,no,no,no,no,2,0,298,Inf,270,298,Hemiptera,Sternorrhyncha,unknown,no,no,no,Hypocrella,Hypocrella discoidea 02,
+V,V111,scale insect/whitefly,88,NA,NA,day298,-,-,-,-,-,-,P,no,no,no,no,no,no,2,0,298,Inf,270,298,Hemiptera,Sternorrhyncha,unknown,no,no,no,unknown,Clavicipitaceae 06,
+N,N01,ant,21,6,50,day1,P,P,P,P,P,AC,AC,1,1,1,1,1,0,0,89,90,270,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N02,ant,22,5,50,day1,P,P,P,P,AC,AC,AC,1,1,1,1,0,0,0,29,30,90,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N03,beetle,25,18,50,day1,P,AC,AC,AC,AC,AC,AC,1,0,0,0,0,0,0,0,1,7,0,1,Coleoptera,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+N,N04,ant,38,15,42,day1,P,P,P,P,P,AC,AC,1,1,1,1,1,0,0,89,90,270,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N05,ant,24,28,42,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,Colobopsis,slight decayed,"slight decayed at gaster, thorax and head",no,Ophiocordyceps,,stroma absent
+N,N06,unknown,24,36,50,day1,P,AC,AC,AC,AL,AL,AL,1,0,0,0,0,0,0,0,1,7,0,1,unknown,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+N,N07,ant,70,39,49,day1,P,P,P,P,P,P,AC,1,1,1,1,1,1,0,269,270,298,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N08,ant,56,40,49,day1,P,P,P,P,P,P,AC,1,1,1,1,1,1,0,269,270,298,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N09,spider,147,34,49,day1,P,P,P,P,P,AC,AC,1,1,1,1,1,0,0,89,90,270,0,1,Araneae,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+N,N10,unknown,165,33,50,day1,P,P,P,AC,AC,AC,AC,1,1,1,0,0,0,0,13,14,30,0,1,unknown,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+N,N11,ant,10,41,48,day1,P,P,P,P,AC,AC,AC,1,1,1,1,0,0,0,29,30,90,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N12,ant,8,41,48,day1,P,P,P,P,AC,AC,AC,1,1,1,1,0,0,0,29,30,90,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N13,spider,60,49,50,day1,P,P,P,P,P,AC,AC,1,1,1,1,1,0,0,89,90,270,0,1,Araneae,unknown,unknown,need check,need check,need check,Gibellula,Gibellula sp04,need check
+N,N14,ant,64,50,50,day1,P,P,P,P,P,AL,AL,1,1,1,1,1,0,0,89,90,270,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N15,ant,66,49,46,day1,P,P,P,P,P,AL,AL,1,1,1,1,1,0,0,89,90,270,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N16,ant,65,50,46,day1,P,P,P,P,P,AC,AC,1,1,1,1,1,0,0,89,90,270,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N17,ant,36,46,46,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,Polyrhachis,decayed,decayed gaster,no,Ophiocordyceps,,stroma present but no ascoma
+N,N18,ant,32,48,41,day1,P,P,P,P,P,AC,AC,1,1,1,1,1,0,0,89,90,270,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N19,ant,28,41,41,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,Polyrhachis,slight decayed,slight decayed at gaster,no,Ophiocordyceps,,stroma present but no ascoma
+N,N20,ant,41,50,39,day1,P,P,P,P,P,AC,AC,1,1,1,1,1,0,0,89,90,270,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N21,ant,12,47,33,day1,P,P,P,P,P,P,AC,1,1,1,1,1,1,0,269,270,298,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N22,ant,55,39,35,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,unknown,no sample,"very decayed, leaving only legs",no sample,unknown,unknown,no sample
+N,N23,unknown,54,39,36,day1,P,P,P,AC,AC,AC,AC,1,1,1,0,0,0,0,13,14,30,0,1,unknown,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+N,N24,ant,28,32,32,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,unknown,no sample,"very decayed, leaving only legs",no sample,unknown,unknown,no sample
+N,N25,ant,18,26,40,day1,P,P,P,P,AC,AC,AC,1,1,1,1,0,0,0,29,30,90,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N26,ant,29,25,33,day1,P,P,P,P,P,AC,AC,1,1,1,1,1,0,0,89,90,270,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N27,ant,19,19,33,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,unknown,no sample,"very decayed, leaving only legs",no sample,unknown,unknown,no sample
+N,N28,ant,32,18,37,day1,P,P,P,P,P,AC,AC,1,1,1,1,1,0,0,89,90,270,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N29,ant,36,18,38,day1,P,P,P,P,P,AC,AC,1,1,1,1,1,0,0,89,90,270,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N30,ant,14,16,37,day1,P,P,P,P,P,AL,AL,1,1,1,1,1,0,0,89,90,270,0,1,Hymenoptera,Apocrita,Polyrhachis,no sample,slight decayed at gaster,no,Ophiocordyceps,Ophiocordyceps sp.,stroma absent
+N,N31,ant,25,12,35,day1,P,P,P,AC,AC,AC,AC,1,1,1,0,0,0,0,13,14,30,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N32,ant,18,4,40,day1,P,P,P,P,AC,AC,AC,1,1,1,1,0,0,0,29,30,90,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N33,ant,26,3,40,day1,P,P,P,P,P,AC,AC,1,1,1,1,1,0,0,89,90,270,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N34,ant,26,2,34,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,unknown,no sample,"very decayed, leaving only legs",no sample,unknown,unknown,no sample
+N,N35,ant,17,2,33,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,unknown,no sample,"very decayed, leaving only legs",no sample,unknown,unknown,no sample
+N,N36,ant,21,1,29,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,unknown,no sample,"very decayed, leaving only legs",no sample,unknown,unknown,no sample
+N,N37,ant,25,5,22,day1,P,P,P,P,P,AC,AC,1,1,1,1,1,0,0,89,90,270,0,1,Hymenoptera,Apocrita,Polyrhachis,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N38,ant,20,6,22,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,Colobopsis,decayed,decayed gaster,no,Ophiocordyceps,,"ascoma present, newly emerge"
+N,N39,ant,17,13,21,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,Polyrhachis,no,still in a very good condition,no,Ophiocordyceps,,stroma absent
+N,N40,ant,17,16,24,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,Colobopsis,decayed,decayed thorax and gaster,no,Ophiocordyceps,,stroma present but no ascoma
+N,N41,ant,31,17,24,day1,P,P,P,P,P,CF,CF,1,1,1,1,1,0,0,89,90,270,0,1,Hymenoptera,Apocrita,Polyrhachis,decayed,decayed head and gaster,no,Ophiocordyceps,Ophiocordyceps sp.,stroma absent
+N,N42,ant,37,23,26,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,unknown,no sample,"very decayed, leaving only legs",no sample,unknown,unknown,no sample
+N,N43,ant,28,33,23,day1,P,P,P,P,P,AC,AC,1,1,1,1,1,0,0,89,90,270,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N44,ant,19,38,22,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,Polyrhachis,very decayed,"leaving only legs, no sample",no sample,no sample,no sample,no sample
+N,N45,ant,15,50,28,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,unknown,no sample,"very decayed, leaving only legs",no sample,no sample,no sample,no sample
+N,N46,ant,28,47,19,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,Colobopsis,slight decayed,"slight decayed at head, thorax and gaster",no,Ophiocordyceps,,stroma absent
+N,N47,ant,11,47,19,day1,P,P,P,P,P,AL,AL,1,1,1,1,1,0,0,89,90,270,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N48,ant,31,45,20,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,Polyrhachis,slight decayed,slight decayed at gaster,"yes, Niveomyces(?)",Ophiocordyceps,,stroma absent
+N,N49,ant,23,48,12,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,Polyrhachis,slight decayed,slight decayed at gaster,no,Ophiocordyceps,,stroma present but no ascoma
+N,N50,ant,3,47,12,day1,P,P,P,P,P,AL,AL,1,1,1,1,1,0,0,89,90,270,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N51,ant,23,42,19,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,Polyrhachis,no,still in a very good condition,"yes, Niveomyces",Ophiocordyceps,,stroma absent
+N,N52,ant,30,41,19,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,unknown,no sample,"very decayed, leaving only legs",no sample,unknown,unknown,no sample
+N,N53,unknown,131,38,11,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,unknown,unknown,,,,,,Moelleriella 01,
+N,N54,ant,20,35,11,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,unknown,no sample,"very decayed, leaving only legs",no sample,unknown,unknown,no sample
+N,N55,ant,28,22,14,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,unknown,no sample,"very decayed, leaving only legs",no sample,unknown,unknown,no sample
+N,N56,ant,39,22,12,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,unknown,no sample,"very decayed, leaving only legs",no sample,unknown,unknown,no sample
+N,N57,ant,38,22,12,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,unknown,no sample,"very decayed, leaving only legs",no sample,unknown,unknown,no sample
+N,N58,ant,71,16,11,day1,P,P,P,P,P,P,AC,1,1,1,1,1,1,0,269,270,298,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N59,ant,16,15,12,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,unknown,no sample,"very decayed, leaving only legs",no sample,unknown,unknown,no sample
+N,N60,ant,35,14,15,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,unknown,no sample,"very decayed, leaving only legs",no sample,unknown,unknown,no sample
+N,N61,ant,12,12,19,day1,P,P,P,P,P,AC,AC,1,1,1,1,1,0,0,89,90,270,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N62,ant,18,4,19,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,unknown,no sample,"very decayed, leaving only legs",no sample,unknown,unknown,no sample
+N,N63,ant,15,4,18,day1,P,P,P,P,AC,AC,AC,1,1,1,1,0,0,0,29,30,90,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N64,ant,24,1,15,day1,P,P,P,AC,AC,AC,AC,1,1,1,0,0,0,0,13,14,30,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N65,ant,28,2,2,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,Polyrhachis,decayed,decayed gaster,no,Ophiocordyceps,,stroma absent
+N,N66,ant,20,2,4,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,unknown,no sample,"very decayed, leaving only legs",no sample,unknown,unknown,no sample
+N,N67,ant,26,8,10,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,unknown,no sample,"very decayed, leaving only legs",no sample,unknown,unknown,no sample
+N,N68,ant,28,6,10,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,unknown,no sample,"very decayed, leaving only legs",no sample,unknown,unknown,no sample
+N,N69,ant,14,13,3,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,Polyrhachis,no,still in a very good condition,no,Ophiocordyceps,,stroma present but no ascoma
+N,N70,ant,20,12,4,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,unknown,no sample,"very decayed, leaving only legs",no sample,unknown,unknown,no sample
+N,N71,ant,19,12,4,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,unknown,no sample,"very decayed, leaving only legs",no sample,unknown,unknown,no sample
+N,N72,ant,12,14,7,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,Polyrhachis,no,still in a very good condition,no,Ophiocordyceps,,stroma present but no ascoma
+N,N73,ant,15,11,9,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,unknown,no sample,"very decayed, leaving only legs",no sample,unknown,unknown,no sample
+N,N74,ant,15,18,5,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,Polyrhachis,no,still in a very good condition,no,Ophiocordyceps,,"ascoma present, brown smooth surface"
+N,N75,ant,18,19,3,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,Polyrhachis ,decayed,decayed gaster,"yes, Niveomyces",Ophiocordyceps,,stroma present but no ascoma
+N,N76,ant,23,24,2,day1,P,P,P,P,P,P,P,1,1,1,1,1,1,1,297,298,Inf,0,1,Hymenoptera,Apocrita,Colobopsis,no,still in a very good condition,no,Ophiocordyceps,,"ascoma present, newly emerge, brown"
+N,N77,ant,18,29,7,day1,P,P,P,P,P,AL,AL,1,1,1,1,1,0,0,89,90,270,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N78,ant,31,29,9,day1,P,P,P,P,P,AC,AC,1,1,1,1,1,0,0,89,90,270,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N79,ant,90,35,1,day1,P,P,P,P,P,P,AC,1,1,1,1,1,1,0,269,270,298,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N80,ant,78,34,1,day1,P,P,P,P,P,AC,AC,1,1,1,1,1,0,0,89,90,270,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N81,ant,38,34,3,day1,P,P,P,P,P,P,AC,1,1,1,1,1,1,0,269,270,298,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N82,ant,18,40,5,day1,P,P,P,P,P,AC,AC,1,1,1,1,1,0,0,89,90,270,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N83,ant,18,40,5,day1,P,P,P,P,P,AC,AC,1,1,1,1,1,0,0,89,90,270,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N84,ant,17,40,5,day1,P,P,P,P,P,AC,AC,1,1,1,1,1,0,0,89,90,270,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N85,ant,23,40,10,day1,P,P,P,P,P,AC,AC,1,1,1,1,1,0,0,89,90,270,0,1,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N86,not epf,117,49,6,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf,NA,NA,NA,NA,NA,NA,NA,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf
+N,N87,spider,125,16,41,day7,-,P,P,P,P,AC,AC,no,2,1,1,1,0,0,83,90,270,1,7,Araneae,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+N,N88,ant,84,49,47,day7,-,P,P,P,P,P,P,no,2,1,1,1,1,1,291,298,Inf,1,7,Hymenoptera,Apocrita,Colobopsis,decayed,decayed gaster and some legs,no,Ophiocordyceps,,stroma absent
+N,N89,not epf,53,43,42,not epf,-,not epf,not epf,not epf,not epf,not epf,not epf,NA,NA,NA,NA,NA,NA,NA,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf
+N,N90,unknown,56,49,38,day7,-,P,P,AC,AC,AC,AC,no,2,1,0,0,0,0,7,14,30,1,7,unknown,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+N,N91,not epf,25,19,31,not epf,-,not epf,not epf,not epf,not epf,not epf,not epf,NA,NA,NA,NA,NA,NA,NA,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf
+N,N92,ant,15,4,35,day7,-,P,P,P,P,P,P,no,2,1,1,1,1,1,291,298,Inf,1,7,Hymenoptera,Apocrita,unknown,no sample,"very decayed, leaving only legs",no sample,unknown,unknown,no sample
+N,N93,ant,69,5,26,day7,-,P,P,P,P,P,P,no,2,1,1,1,1,1,291,298,Inf,1,7,Hymenoptera,Apocrita,unknown,no sample,"very decayed, leaving only legs",no sample,unknown,unknown,no sample
+N,N94,unknown,18,4,22,day7,-,P,P,AC,AC,AC,AC,no,2,1,0,0,0,0,7,14,30,1,7,unknown,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+N,N95,ant,23,9,29,day7,-,P,P,P,P,AC,AC,no,2,1,1,1,0,0,83,90,270,1,7,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N96,ant,37,28,29,day7,-,P,P,P,P,P,P,no,2,1,1,1,1,1,291,298,Inf,1,7,Hymenoptera,Apocrita,Polyrhachis,slight decayed,slight decayed at gaster,no,Ophiocordyceps,,"ascoma present, small and black, rough with protruded strutures"
+N,N97,ant,30,47,18,day7,-,P,P,P,P,P,AC,no,2,1,1,1,1,0,263,270,298,1,7,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N98,spider,23,46,18,day7,-,P,AC,AC,AC,AC,AC,no,2,0,0,0,0,0,0,7,14,1,7,Araneae,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+N,N99,unknown,93,47,12,day7,-,P,P,P,P,P,AC,no,2,1,1,1,1,0,263,270,298,1,7,unknown,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+N,N100,ant,24,26,12,day7,-,P,P,P,AC,AC,AC,no,2,1,1,0,0,0,23,30,90,1,7,Hymenoptera,Apocrita,Polyrhachis,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N101,ant,12,5,19,day7,-,P,P,P,P,P,AC,no,2,1,1,1,1,0,263,270,298,1,7,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N102,not epf,65,9,4,not epf,-,not epf,not epf,not epf,not epf,not epf,not epf,NA,NA,NA,NA,NA,NA,NA,not epf,not epf,not epf,not epf,not epf,not epf,no epf,not epf,not epf,not epf,not epf,not epf,not epf,not epf
+N,N103,scale insect/whitefly,67,37,49,day14,-,-,P,P,P,P,P,no,no,2,1,1,1,1,284,298,Inf,7,14,Hemiptera,Sternorrhyncha,unknown,no,no,no,Hypocrella,Hypocrella 05,
+N,N104,ant,33,46,47,day14,-,-,P,P,P,P,P,no,no,2,1,1,1,1,284,298,Inf,7,14,Hymenoptera,Apocrita,unknown,no sample,"very decayed, leaving only some body parts",no sample,unknown,unknown,no sample
+N,N105,ant,59,46,43,day14,-,-,P,P,P,P,P,no,no,2,1,1,1,1,284,298,Inf,7,14,Hymenoptera,Apocrita,unknown,no sample,"very decayed, leaving only some body parts",no sample,unknown,unknown,no sample
+N,N106,ant,27,48,32,day14,-,-,P,P,P,P,P,no,no,2,1,1,1,1,284,298,Inf,7,14,Hymenoptera,Apocrita,unknown,no sample,"very decayed, leaving only legs",no sample,unknown,unknown,no sample
+N,N107,ant,24,37,32,day14,-,-,P,P,P,P,P,no,no,2,1,1,1,1,284,298,Inf,7,14,Hymenoptera,Apocrita,unknown,no sample,"very decayed, leaving only some body parts",no sample,unknown,unknown,no sample
+N,N108,ant,23,46,24,day14,-,-,P,P,P,AC,AC,no,no,2,1,1,0,0,76,90,270,7,14,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N109,ant,15,30,23,day14,-,-,P,P,P,AC,AC,no,no,2,1,1,0,0,76,90,270,7,14,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N110,ant,22,44,11,day14,-,-,P,P,P,P,P,no,no,2,1,1,1,1,284,298,Inf,7,14,Hymenoptera,Apocrita,unknown,no sample,"very decayed, leaving only some body parts",no sample,unknown,unknown,no sample
+N,N111,ant,19,1,6,day14,-,-,P,P,P,P,P,no,no,2,1,1,1,1,284,298,Inf,7,14,Hymenoptera,Apocrita,unknown,no sample,"very decayed, leaving only some body parts",no sample,unknown,unknown,no sample
+N,N112,spider,85,19,42,day30,-,-,-,P,AC,AC,AC,no,no,no,2,0,0,0,0,30,90,14,30,Araneae,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+N,N113,spider,20,23,47,day30,-,-,-,P,AC,AC,AC,no,no,no,2,0,0,0,0,30,90,14,30,Araneae,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+N,N114,ant,12,25,41,day30,-,-,-,P,P,P,AC,no,no,no,2,1,1,0,240,270,298,14,30,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N115,ant,31,36,37,day30,-,-,-,P,P,P,AC,no,no,no,2,1,1,0,240,270,298,14,30,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N116,ant,11,15,21,day30,-,-,-,P,P,P,P,no,no,no,2,1,1,1,268,298,Inf,14,30,Hymenoptera,Apocrita,Polyrhachis,very decayed,leaving only some body parts,no,no sample,no sample,no sample
+N,N117,ant,25,23,22,day30,-,-,-,P,AC,AC,AC,no,no,no,2,0,0,0,0,30,90,14,30,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N118,ant,25,26,15,day30,-,-,-,P,AC,AC,AC,no,no,no,2,0,0,0,0,30,90,14,30,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N119,ant,17,25,15,day30,-,-,-,P,P,CF,CF,no,no,no,2,1,0,0,60,90,270,14,30,Hymenoptera,Apocrita,Colobopsis,no sample,slight decayed at gaster,no,Ophiocordyceps,Ophiocordyceps sp.,ascoma present
+N,N120,scale insect/whitefly,138,15,20,day30,-,-,-,P,P,AL,AL,no,no,no,2,1,0,0,60,90,270,14,30,Hemiptera,Sternorrhyncha,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+N,N121,spider,116,13,15,day30,-,-,-,P,P,AC,AC,no,no,no,2,1,0,0,60,90,270,14,30,Araneae,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+N,N122,scale insect/whitefly,17,32,1,day30,-,-,-,P,AC,AC,AC,no,no,no,2,0,0,0,0,30,90,14,30,Hemiptera,Sternorrhyncha,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+N,N123,scale insect/whitefly,146,49,6,day30,-,-,-,P,AC,AC,AC,no,no,no,2,0,0,0,0,30,90,14,30,Hemiptera,Sternorrhyncha,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+N,N124,spider,80,50,44,day90,-,-,-,-,P,AC,AC,no,no,no,no,2,0,0,0,90,270,30,90,Araneae,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+N,N125,unknown,17,47,44,day90,-,-,-,-,P,AC,AC,no,no,no,no,2,0,0,0,90,270,30,90,unknown,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+N,N126,scale insect/whitefly,141,33,48,day90,-,-,-,-,P,AC,AC,no,no,no,no,2,0,0,0,90,270,30,90,Hemiptera,Sternorrhyncha,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+N,N127,scale insect/whitefly,46,34,42,day90,-,-,-,-,P,AC,AC,no,no,no,no,2,0,0,0,90,270,30,90,Hemiptera,Sternorrhyncha,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+N,N128,ant,12,1,39,day90,-,-,-,-,P,P,P,no,no,no,no,2,1,1,208,298,Inf,30,90,Hymenoptera,Apocrita,unknown,no sample,"very decayed, leaving only some body parts",no sample,unknown,unknown,no sample
+N,N129,ant,13,20,37,day90,-,-,-,-,P,AL,AL,no,no,no,no,2,0,0,0,90,270,30,90,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N130,scale insect/whitefly,38,27,32,day90,-,-,-,-,P,AC,AC,no,no,no,no,2,0,0,0,90,270,30,90,Hemiptera,Sternorrhyncha,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+N,N131,ant,12,24,30,day90,-,-,-,-,P,P,P,no,no,no,no,2,1,1,208,298,Inf,30,90,Hymenoptera,Apocrita,Colobopsis,no,still in a very good condition,"yes, Niveomyces",Ophiocordyceps,,stroma present but no ascoma
+N,N132,ant,24,39,22,day90,-,-,-,-,P,P,P,no,no,no,no,2,1,1,208,298,Inf,30,90,Hymenoptera,Apocrita,Colobopsis,no,still in a very good condition,no,Ophiocordyceps,,"ascoma present, brown with rough protruded surface"
+N,N133,ant,13,11,30,day90,-,-,-,-,P,P,P,no,no,no,no,2,1,1,208,298,Inf,30,90,Hymenoptera,Apocrita,Polyrhachis,slight decayed,slight decayed at gaster,no,Ophiocordyceps,,stroma present but no ascoma
+N,N134,ant,13,5,20,day90,-,-,-,-,P,P,P,no,no,no,no,2,1,1,208,298,Inf,30,90,Hymenoptera,Apocrita,unknown,no sample,"very decayed, leaving only some body parts",no sample,unknown,unknown,no sample
+N,N135,ant,36,2,12,day90,-,-,-,-,P,AC,AC,no,no,no,no,2,0,0,0,90,270,30,90,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N136,ant,16,11,18,day90,-,-,-,-,P,P,P,no,no,no,no,2,1,1,208,298,Inf,30,90,Hymenoptera,Apocrita,Polyrhachis,no,still in a very good condition,no,Ophiocordyceps,,stroma present but no fruiting body
+N,N137,ant,25,34,12,day90,-,-,-,-,P,P,AC,no,no,no,no,2,1,0,180,270,298,30,90,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N138,ant,12,46,20,day90,-,-,-,-,P,P,P,no,no,no,no,2,1,1,208,298,Inf,30,90,Hymenoptera,Apocrita,,,,,,,
+N,N139,scale insect/whitefly,154,48,6,day90,-,-,-,-,P,P,P,no,no,no,no,2,1,1,208,298,Inf,30,90,Hemiptera,Sternorrhyncha,unknown,no,no,no,Moelleriella,Moelleriella 02,
+N,N140,scale insect/whitefly,133,47,10,day90,-,-,-,-,P,P,P,no,no,no,no,2,1,1,208,298,Inf,30,90,Hemiptera,Sternorrhyncha,unknown,no,no,no,Moelleriella,Moelleriella 02,
+N,N141,ant,27,41,9,day90,-,-,-,-,P,AC,AC,no,no,no,no,2,0,0,0,90,270,30,90,Hymenoptera,Apocrita,Polyrhachis,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N142,ant,24,30,9,day90,-,-,-,-,P,P,P,no,no,no,no,2,1,1,208,298,Inf,30,90,Hymenoptera,Apocrita,Colobopsis,slight decayed,slight decayed at head and thorax,no,Ophiocordyceps,,stroma absent
+N,N143,ant,20,36,2,day90,-,-,-,-,P,AC,AC,no,no,no,no,2,0,0,0,90,270,30,90,Hymenoptera,Apocrita,unknown,no sample,cadaver disappear,no sample,unknown,unknown,no sample
+N,N144,ant,18,32,1,day90,-,-,-,-,P,P,P,no,no,no,no,2,1,1,208,298,Inf,30,90,Hymenoptera,Apocrita,Polyrhachis,slight decayed,slight decayed at gaster,no,Ophiocordyceps,,"ascoma present, black and covered with a layer of opportunistic fungi (?)"
+N,N145,scale insect/whitefly,64,28,2,day90,-,-,-,-,P,AC,AC,no,no,no,no,2,0,0,0,90,270,30,90,Hemiptera,Sternorrhyncha,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+N,N146,ant,21,41,42,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Hymenoptera,Apocrita,unknown,no sample,"very decayed, leaving only some body parts",no sample,unknown,unknown,no sample
+N,N147,ant,40,48,41,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Hymenoptera,Apocrita,Colobopsis,no,still in a very good condition,no,Ophiocordyceps,,stroma present but no ascoma
+N,N148,ant,38,50,39,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Hymenoptera,Apocrita,Colobopsis,no,still in a very good condition,"yes, Niveomyces(?)",Ophiocordyceps,,"ascoma present, black with rough protruded structures"
+N,N149,ant,121,44,14,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Hymenoptera,Apocrita,Polyrhachis,no,still in a very good condition,no,Ophiocordyceps,,"ascoma presence, small and black, rough protruded structure on the surface"
+N,N150,ant,27,34,23,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Hymenoptera,Apocrita,Colobopsis,no,still in a very good condition,no,Ophiocordyceps,,stroma present but no ascoma
+N,N151,ant,27,32,49,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Hymenoptera,Apocrita,Colobopsis,no,still in a very good condition,no,Ophiocordyceps,,"ascomata present, black with rough protruded structures"
+N,N152,ant,29,34,45,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Hymenoptera,Apocrita,Colobopsis,no,still in a very good condition,no,Ophiocordyceps,,stroma absent
+N,N153,spider,228,36,46,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Araneae,unknown,unknown,no,no,no,Gibellula,Gibellula sp08,three synnemata with conidiospores
+N,N154,ant,61,29,35,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Hymenoptera,Apocrita,Colobopsis,no,still in a very good condition,no,Ophiocordyceps,,stroma present but no ascoma
+N,N155,ant,31,24,22,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Hymenoptera,Apocrita,Colobopsis,slight decayed,slight decayed at legs,no,Ophiocordyceps,,stroma present but no ascoma
+N,N156,spider,142,18,19,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Araneae,unknown,unknown,no,no,no,Gibellula,Gibellula sp11,"single synnema with bulb-like yellow tip (without conidiospore), mycelium covered body with conidiospore attached"
+N,N157,ant,23,19,16,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Hymenoptera,Apocrita,unknown,no sample,"very decayed, leaving only legs",no sample,unknown,unknown,no sample
+N,N158,ant,51,20,28,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Hymenoptera,Apocrita,unknown,no sample,"very decayed, leaving only some body parts",no sample,unknown,unknown,no sample
+N,N159,ant,41,15,50,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Hymenoptera,Apocrita,unknown,no sample,"very decayed, leaving only some body parts",no sample,unknown,unknown,no sample
+N,N160,ant,18,11,45,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Hymenoptera,Apocrita,Polyrhachis,no,still in a very good condition,no,Ophiocordyceps,,stroma absent
+N,N161,ant,41,5,25,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Hymenoptera,Apocrita,Colobopsis,no,still in a very good condition,no,Ophiocordyceps,,"ascoma present, rough surface, black small protruded structures"
+N,N162,spider,208,6,22,day270,-,-,-,-,-,P,AC,no,no,no,no,no,2,0,0,270,298,90,270,Araneae,unknown,unknown,no sample,no sample,no sample,unknown,unknown,no sample
+N,N163,ant,13,5,20,day270,-,-,-,-,-,P,P,no,no,no,no,no,2,1,28,298,Inf,90,270,Hymenoptera,Apocrita,unknown,no sample,"very decayed, leaving only some body parts",no sample,unknown,unknown,no sample
+N,N164,ant,51,4,7,day298,-,-,-,-,-,-,P,no,no,no,no,no,no,2,0,298,Inf,270,298,Hymenoptera,Apocrita,Polyrhachis,decayed,decayed gaster and legs,no,Ophiocordyceps,,stroma present but no ascoma
+N,N165,spider,88,NA,NA,day298,-,-,-,-,-,-,P,no,no,no,no,no,no,2,0,298,Inf,270,298,Araneae,unknown,unknown,no,no,no,Gibellula,Gibellula sp01,
+N,N166,ant,21,NA,NA,day298,-,-,-,-,-,-,P,no,no,no,no,no,no,2,0,298,Inf,270,298,Hymenoptera,Apocrita,Colobopsis,no,still in a very good condition,no,Ophiocordyceps,,stroma present but no ascoma
+N,N167,ant,17,NA,NA,day298,-,-,-,-,-,-,P,no,no,no,no,no,no,2,0,298,Inf,270,298,Hymenoptera,Apocrita,Colobopsis,no,still in a very good condition,no,Ophiocordyceps,,stroma present but no ascoma
+N,N168,ant,31,NA,NA,day298,-,-,-,-,-,-,P,no,no,no,no,no,no,2,0,298,Inf,270,298,Hymenoptera,Apocrita,Polyrhachis,no,still in a very good condition,no,Ophiocordyceps,,stroma absent
+N,N169,ant,15,NA,NA,day298,-,-,-,-,-,-,P,no,no,no,no,no,no,2,0,298,Inf,270,298,Hymenoptera,Apocrita,unknown,no sample,"very decayed, leaving only some body parts",no sample,unknown,unknown,no sample
+N,N170,ant,14,NA,NA,day298,-,-,-,-,-,-,P,no,no,no,no,no,no,2,0,298,Inf,270,298,Hymenoptera,Apocrita,Polyrhachis,no,still in a very good condition,no,Ophiocordyceps,,stroma present but no ascoma
+N,N171,ant,21,NA,NA,day298,-,-,-,-,-,-,P,no,no,no,no,no,no,2,0,298,Inf,270,298,Hymenoptera,Apocrita,unknown,no sample,"very decayed, leaving only some body parts",no sample,unknown,unknown,no sample
+N,N172,scale insect/whitefly,32,NA,NA,day298,-,-,-,-,-,-,P,no,no,no,no,no,no,2,0,298,Inf,270,298,Hemiptera,Sternorrhyncha,unknown,no,no,no,Moelleriella,Moelleriella 02,
+N,N173,ant,34,NA,NA,day298,-,-,-,-,-,-,P,no,no,no,no,no,no,2,0,298,Inf,270,298,Hymenoptera,Apocrita,Colobopsis,no,still in a very good condition,no,Ophiocordyceps,,"ascoma present, small and dark brown, protruded structures on the surface"
+N,N174,ant,27,NA,NA,day298,-,-,-,-,-,-,P,no,no,no,no,no,no,2,0,298,Inf,270,298,Hymenoptera,Apocrita,Colobopsis,decayed,decayed gaster,no,Ophiocordyceps,,stroma present but no ascoma
+N,N175,ant,25,NA,NA,day298,-,-,-,-,-,-,P,no,no,no,no,no,no,2,0,298,Inf,270,298,Hymenoptera,Apocrita,unknown,no sample,"very decayed, leaving only some body parts",no sample,unknown,unknown,no sample
+N,N176,ant,32,NA,NA,day298,-,-,-,-,-,-,P,no,no,no,no,no,no,2,0,298,Inf,270,298,Hymenoptera,Apocrita,Colobopsis,no,still in a very good condition,no,Ophiocordyceps,,stroma present but no ascoma
+N,N177,ant,18,NA,NA,day298,-,-,-,-,-,-,P,no,no,no,no,no,no,2,0,298,Inf,270,298,Hymenoptera,Apocrita,Colobopsis,no,still in a very good condition,no,Ophiocordyceps,,"ascoma present, light orange smooth surface"
