@@ -1,9 +1,20 @@
-# Height above ground
+# SUPPLEMENTARY FIGURE: FIG. S5
+# BOXPLOT WITH JITTER
+
+# Data were pooled across three sampling quadrats
+# To examine the cadaver's height differences 
+# Between host group (hymenopteran and non-hymenopteran cadavers)
+# Host group was treated as fixed effect (predictor)
+# Quadrats as the random effect
+# Cadaver's height treated as response variables
+
 
 # PACKAGES
-library(lme4)
+library(lme4) # glmm
 library(emmeans)
 library(dplyr)
+library(ggplot2)
+library(ggpubr)
 
 # -----SET WORKING DIRECTORY ---------------------------------------------------
 proj.path <- getwd()
@@ -35,6 +46,26 @@ dis.compare <- dis.clean %>%
 print(dis.compare)
 
 
+# statistical test 
+# Testing differences between cadaver's height between two groups
+
+# Fit generalized linear mixed-effect model
+# Quadrat as a random effect
+# assume Gamma distribution
+h.glm <- glmer(Height.cm ~ Host.order + (1|Quadrat), 
+               family = Gamma(link ="log"), 
+               data = dis.compare)
+
+summary(h.glm)
+
+# Pairwise comparison
+# Using Tukey's HSD post-hoc
+h.glm.emm <- emmeans(h.glm, pairwise ~Host.order, type = "response", adjust = "Tukey")
+summary(h.glm.emm)
+
+
+
+
 #--------------------------------------------------------------------------------------------------------------------------
 # HEIGHT ABOVE GROUND FOR HOST GROUPS
 # visual compare the height.cm between two host group
@@ -61,21 +92,9 @@ diff_height
 ggsave("diff_height2.png", width = 20, height = 20, units = "cm", dpi = 300)
 
 
-# statistical test 
-# to see if there is any diff. of height between host group
-
-h.glm <- glmer(Height.cm ~ Host.order + (1|Quadrat), 
-               family = Gamma(link ="log"), 
-               data = dis.compare)
-
-summary(h.glm) 
-
-h.glm.emm <- emmeans(h.glm, pairwise ~Host.order, type = "response", adjust = "Tukey")
-summary(h.glm.emm)
-
-
+# NNED TO REMOVE FROM THIS SHEET
 #---------------------------------------------------------------------------------------------------------
-# NEED TO CHECK THE VARIABILITY OF THE HEIGHT DATA ACROSS QUADRATS
+# TO CHECK THE VARIABILITY OF THE HEIGHT DATA ACROSS QUADRATS
 # use ANOVA ANALYSIS
 #----------------------------------------------------------------------------------------------------------
 
@@ -118,3 +137,6 @@ p.combine <- ggarrange(p.all, p.ant, p.nonant,
 ggsave("height_in_quadrats.png", p.combine, width = 30, height = 50, units = "cm", dpi = 300)
 
 # END -------------------------------------------------------------------------------------------------------------
+
+
+

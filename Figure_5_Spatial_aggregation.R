@@ -1,10 +1,11 @@
-# SPATIAL DISTRIBUTION - SNAPSHOT
+# SPATIAL DISTRIBUTION
+# FIGURE 5A, 5B, 5C
 # data set were pooled across time
 
 
 # -----PACKAGES ----------------------------------------------------------------
-library(spatstat) # for nearest neighbour distance (nndist function)
-library(spatstat.geom)
+
+library(spatstat.geom) # sub-package from spatstat - for nearest neighbour distance
 library(dplyr)
 library(ggplot2)
 library(ggpubr)
@@ -45,7 +46,6 @@ summary(dist.clean) # clean data!
 
 # each quadrat contains different number of individuals!
 summary(dist.clean$Quadrat) 
-
 
 
 # -----HYEMNOPTERA: SPATIAL DISTRIBUTION (SNAPSHOT) ----------------------------

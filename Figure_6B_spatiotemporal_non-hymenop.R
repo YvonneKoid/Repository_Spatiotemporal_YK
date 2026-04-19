@@ -1,8 +1,14 @@
-## load packages
-library(spatstat) # calculate nearest neighbour distances # nndist()
-library(spatstat.geom)
+# SPATIOTEMPORAL DISTRIBUTION: NON-HYMENOPTERA
+# To assess whether the newly appeared non-Hymenop. cadavers occur closer to the existing ones
+# involve time points (temporal scale)
+
+# FIGURE 6B, 6D
+
+#------- LOAD PACKAGES -----------------------------------------------------------------------------------
+library(spatstat.geom) # sub-package from spatstat - for nearest neighbour distance
 library(dplyr) 
 library(ggplot2)
+library(cowplot) # use to combine multiple graphs
 library(ggpubr) # use when combining multiple graphs
 library(tidyr)
 
@@ -10,11 +16,11 @@ library(flextable) # data table for export to words
 library(officer)
 library(broom)
 
-# -----SET WORKING DIRECTORY ---------------------------------------------------
+# -----SET WORKING DIRECTORY --------------------------------------------------------------------------------
 proj.path <- getwd()
 
 
-# IMPORT DATA -------------------------------------------------------------
+# IMPORT DATA --------------------------------------------------------------------------------------------------
 # the "as.is" argument: listed out the data from data type class  
 raw1 <- read.csv(file.path(proj.path, "monitor_data.csv"), header = T, as.is = F)
 summary(raw1)
@@ -31,9 +37,9 @@ summary(dist.clean1)
 
 # remove the "unknown" from the data 
 dist.clean2 <- dist.clean1 %>%
-  filter(Host != "unknown")
+  filter(Host != "unknown") # remove cadavers that are unknown
 
-table(dist.clean2$Host) # removed the 
+table(dist.clean2$Host)
 
 #---------------------------------------------------------------------------------------------------------------------------------------------------------
 # select data where host =ant 
@@ -770,20 +776,34 @@ print(doc_nonhyme_pvalue, target = "nonhyme_pvalue_corrected.docx")
 
 #------------------------------------------------------------------------------------------------------------------------
 
+# create new grouping variable for combined legend
+com_obs_sim2$legend_group <- ifelse(com_obs_sim2$type == "obs" & com_obs_sim2$interval %in% c(60,83),
+                                    "Observed Mean (significant)",
+                                    ifelse(com_obs_sim2$type == "obs",
+                                           "Observed Mean",
+                                           "Simulated Mean"))
+
+
+
 # GGPLOT: MEAN NNDIST AGAINST DAY INTERVAL --------------------------------
+
 nonhyme_nndist_interval <- ggplot(data = com_obs_sim2, 
-                          aes(x = interval)) +
+                                  aes(x = interval)) +
   # null distribution
   geom_errorbar(aes(ymin = quan_lower_05, 
                     ymax = quan_upper_95, 
-                    color = type), 
+                    color = legend_group), 
                 width = 0,
                 alpha = 0.6,
-                linewidth = 2) + # thickness of the quantile line
-  geom_point(aes(y = ifelse(type == "obs", mean_nndist, median_sim), 
-                 color = type, 
-                 shape = type), 
+                linewidth = 1.5) +
+  
+  # points - observed and simulated mean
+  geom_point(aes(y = mean_nndist,
+                 color = legend_group,
+                 fill = legend_group,
+                 shape = legend_group), 
              size = 3.5) + 
+  
   scale_x_continuous(limits = c(0, 270),
                      breaks = seq(0, 270, by = 30)) +
   scale_y_continuous(labels = function(x) x*10,
@@ -793,17 +813,36 @@ nonhyme_nndist_interval <- ggplot(data = com_obs_sim2,
        y = "Nearest neighbour distance (cm)", 
        color = "", 
        shape = "") +
-  scale_color_manual(values = c("obs" = "#0077b6", "simu" = "#ea7317"),
-                     labels = c("Mean Observed", "Median Simulated")) +
-  scale_shape_manual(values = c("obs" = 16, "simu" = 17),
-                     labels = c("Mean Observed", "Median Simulated")) +
+  
+  # Map shapes: circles for observed, triangle for simulated
+  scale_shape_manual(values = c("Observed Mean" = 16, 
+                                "Observed Mean (significant)" = 16, 
+                                "Simulated Mean" = 17)) +
+  
+  # Map colors
+  scale_color_manual(values = c("Observed Mean" = "#0077b6", 
+                                "Observed Mean (significant)" = "limegreen", 
+                                "Simulated Mean" = "#ea7317")) +
+  
+  scale_fill_manual(values = c("Observed Mean" = "#0077b6", 
+                               "Observed Mean (significant)" = "limegreen", 
+                               "Simulated Mean" = "#ea7317")) +
+  
+  # Merge color and shape into one legend
+  guides(fill = "none",
+         color = guide_legend(title = "", byrow = TRUE),
+         shape = guide_legend(title = "", byrow = TRUE)) +
+  
   theme_pubr() +
   theme(legend.text = element_text(size = 16),
         axis.title = element_text(size = 16),
         axis.text = element_text(size = 14),
-        legend.position.inside = c(0.5, 1))
+        legend.position = "right",
+        legend.direction = "vertical",
+        legend.spacing.y = unit(1.0, "cm"),
+        legend.key.height = unit(1.0, "cm"))
 
-print(nonhyme_nndist_interval)
+nonhyme_nndist_interval
 
 ggsave("nonhyme_nndist_interval.png", 
        nonhyme_nndist_interval, 
@@ -815,20 +854,33 @@ ggsave("nonhyme_nndist_interval.png",
 
 # GGPLOT: SES GRAPH -------------------------------------------------------------------------------
 
+# create a column for to set color for significant point (time point 60 and 83)
+ses_df$point_color <- ifelse(ses_df$interval %in% c(60, 83), "limegreen", "black")
+
+ses_df
+
+
 nonhyme_SES_plot <- ggplot(data = ses_df, aes(x = interval)) +
   
-  # Observed
-  geom_point(aes(y = SES), size = 3.5) +
+  # Observed points with conditional color
+  geom_point(aes(y = SES, color = point_color), 
+             size = 3.5) +
   geom_hline(yintercept = 0, linetype = "dashed", color = "darkgrey") +
   scale_color_manual(name = NULL,
-                     values = "black") +
+                     labels = c("SES", "SES (significant)"),
+                     values = c("black" = "black", "limegreen" = "limegreen")) +
   scale_y_continuous(limits = c(-3.0, 3.0),
                      breaks = seq(-3.0, 3.0, by = 0.5)) +
   scale_x_continuous(limits = c(0, 270),
                      breaks = seq(0, 270, by = 30)) +
-  labs(x = expression(Delta~"Time point (day)") , y = "Standardised effect size (SES)") +
+  labs(x = expression(Delta~"Time point (day)") , 
+       y = "Standardised effect size (SES)") +
   theme_pubr() +
-  theme(legend.text = element_text(size = 16),
+  theme(legend.position = "right",
+        legend.direction = "vertical",
+        legend.key.height = unit(1.0, "cm"),
+        legend.spacing.y = unit(1.0, "cm"),
+        legend.text = element_text(size = 16),
         axis.title = element_text(size = 16),
         axis.text = element_text(size = 14))
 
@@ -842,96 +894,48 @@ ggsave("nonhyme_SES_plot.png",
        dpi = 300)
 
 #--------------------------------------------------------------------------------------------------------------
-merged_final <- ggarrange(hyme_nndist_interval, nonhyme_nndist_interval, 
-          hyme_SES_plot, nonhyme_SES_plot, 
-          ncol = 2, 
-          nrow = 2,
-          labels = "AUTO", 
-          font.label = list(size = 24, face = "bold"))
-
-ggsave("merge_final.png", width = 30, height = 30, dpi =300, unit = "cm")
-
-# end here
-
-#--------------------------------------------------------------------------------------------------------------
-# FOR PPT 
-# bigger font size
-#--------------------------------------------------------------------------------------------------------------
-
-# GGPLOT: MEAN NNDIST AGAINST DAY INTERVAL --------------------------------
-nonhyme_nndist_interval_ppt <- ggplot(data = com_obs_sim2, 
-                                  aes(x = interval)) +
-  # null distribution
-  geom_errorbar(aes(ymin = quan_lower_05, 
-                    ymax = quan_upper_95, 
-                    color = type), 
-                width = 0,
-                alpha = 0.6,
-                linewidth = 2) + # thickness of the quantile line
-  geom_point(aes(y = ifelse(type == "obs", mean_nndist, median_sim), 
-                 color = type, 
-                 shape = type), 
-             size = 3.5) + 
-  scale_x_continuous(limits = c(0, 270),
-                     breaks = seq(0, 270, by = 30)) +
-  scale_y_continuous(labels = function(x) x*10,
-                     limits = c(0, 30),
-                     breaks = seq(0, 30, by = 5)) +
-  labs(x = expression(Delta~"Time point (day)"), 
-       y = "Nearest neighbour distance (cm)", 
-       color = "", 
-       shape = "") +
-  scale_color_manual(values = c("obs" = "#0077b6", "simu" = "#ea7317"),
-                     labels = c("Mean Observed", "Median Simulated")) +
-  scale_shape_manual(values = c("obs" = 16, "simu" = 17),
-                     labels = c("Mean Observed", "Median Simulated")) +
-  theme_pubr() +
-  theme(legend.text = element_text(size = 24),
-        axis.title = element_text(size = 24),
-        axis.title.x = element_text(margin = margin(t = 10)),
-        axis.title.y = element_text(margin = margin(r = 10)),
-        axis.text = element_text(size = 22),
-        legend.position.inside = c(0.5, 1))
-
-print(nonhyme_nndist_interval_ppt)
-
-ggsave("nonhyme_nndist_interval02_ppt.png", 
-       nonhyme_nndist_interval_ppt, 
-       width = 25, 
-       height = 20, 
-       dpi = 300, 
-       units = "cm")
+# Merging all 4 graphs (nndist + ses) for both Hymenoptera and non-Hymenoptera
+# use cowplot package here
 
 
-# GGPLOT: SES GRAPH -------------------------------------------------------------------------------
 
-nonhyme_SES_plot_PPT <- ggplot(data = ses_df, aes(x = interval)) +
-  
-  # Observed
-  geom_point(aes(y = SES), size = 3.5) +
-  geom_hline(yintercept = 0, linetype = "dashed", color = "darkgrey") +
-  scale_color_manual(name = NULL,
-                     values = "black") +
-  scale_y_continuous(limits = c(-3.0, 3.0),
-                     breaks = seq(-3.0, 3.0, by = 0.5)) +
-  scale_x_continuous(limits = c(0, 270),
-                     breaks = seq(0, 270, by = 30)) +
-  labs(x = expression(Delta~"Time point (day)"), y = "Standardised effect size (SES)") +
-  theme_pubr() +
-  theme(legend.text = element_text(size = 24),
-        axis.title = element_text(size = 24),
-        axis.title.x = element_text(margin = margin(t = 10)),
-        axis.title.y = element_text(margin = margin(r = 10)),
-        axis.text = element_text(size = 22))
 
-print(nonhyme_SES_plot_PPT)
+# Extract the legends 
+legend_nndist_nonhyme <- get_legend(nonhyme_nndist_interval) # for nndist non-hymenoptera
+legend_ses_nonhyme <- get_legend(nonhyme_SES_plot) # for ses of non-hymenoptera
 
-ggsave("nonhyme_SES_plot02_ppt.png", 
-       nonhyme_SES_plot_PPT, 
-       width = 25, 
-       height = 20, 
-       unit = "cm", 
-       dpi = 300)
+# Stack the two legends vertically
+combined_legend <- plot_grid(legend_nndist_nonhyme, legend_ses_nonhyme,
+                             ncol = 1,
+                             rel_heights = c(1, 1))  # legend size 1:1
+
+# Remove legends from all plots
+plotA_noleg <- hyme_nndist_interval + theme(legend.position = "none")
+plotB_noleg <- nonhyme_nndist_interval + theme(legend.position = "none")
+plotC_noleg <- hyme_SES_plot + theme(legend.position = "none")
+plotD_noleg <- nonhyme_SES_plot + theme(legend.position = "none")
+
+# Combine panels
+panels <- plot_grid(plotA_noleg, plotB_noleg,
+                    plotC_noleg, plotD_noleg,
+                    ncol = 2, nrow = 2,
+                    align = "hv",
+                    axis = "tblr",
+                    labels = c("A", "B", "C", "D"),
+                    label_size = 24)
+plot_grid(panels)
+
+# save the combine panels 
+ggsave("panels.png", width = 30, height = 30, dpi = 300, unit = "cm")
+
+
+# save the stacked legends separately
+plot_grid(combined_legend)
+
+ggsave("combined.png", width = 30, height = 30, dpi = 300, unit = "cm")
+
+
+# Combine the panels and the legends externally in the inkscape program
 
 
 

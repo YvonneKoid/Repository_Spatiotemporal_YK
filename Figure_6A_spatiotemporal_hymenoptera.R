@@ -2,12 +2,11 @@
 # To assess whether the newly appeared Hymenop. cadavers occur closer to the existing ones
 # involve time points (temporal scale)
 
-
+# FIGURE 6A, 6C
 
 # -----PACKAGES ----------------------------------------------------------------
 
-library(spatstat) # calculate nearest neighbour distances # nndist()
-library(spatstat.geom)
+library(spatstat.geom) # sub-package from spatstat - for nearest neighbour distance
 library(dplyr) 
 library(ggplot2)
 library(ggpubr) # use when combining multiple graphs
@@ -596,7 +595,7 @@ meanNN_sim <- bind_all_obs %>%
   summarise( # the do a summary statistic
     mean_nndist = mean(meanNN), # this is the mean of mean nndist SIM
     sd = sd(meanNN),
-    median_sim = median(meanNN),
+    median_sim = median(meanNN), # optional
     quan_lower_05 = quantile(meanNN, 0.05), # quantile CI from 1000 simulations for that daypair
     quan_upper_95 = quantile(meanNN, 0.95))
 
@@ -646,7 +645,7 @@ simulated <- combined_df2 %>%
          sd_simu = sd, 
          quan_lower_05, 
          quan_upper_95, 
-         median_sim)
+         median_sim) # median is optional, acting as the diagnostic
 
 # join by interval; then calculate the SES (OBSERVED vs SIMULATED MEAN)
 ses_df <- observed %>% 
@@ -726,8 +725,9 @@ hyme_nndist_interval <- ggplot(data = combined_df2,
                     color = type), 
                 width = 0,
                 alpha = 0.6,
-                linewidth = 2) + # thickness of the line
-  geom_point(aes(y = ifelse(type == "obs", mean_nndist, median_sim), 
+                linewidth = 1.5, # thickness of the line
+                show.legend = FALSE) + 
+  geom_point(aes(y = mean_nndist, # use the mean NNDs for plotting the y-axis
                  color = type, 
                  shape = type), 
              size = 3.5) + 
@@ -741,14 +741,14 @@ hyme_nndist_interval <- ggplot(data = combined_df2,
        color = "", 
        shape = "") +
   scale_color_manual(values = c("obs" = "#0077b6", "simu" = "#ea7317"),
-                     labels = c("Mean Observed", "Median Simulated")) +
+                     labels = c("Observed Mean", "Simulated Mean")) +
   scale_shape_manual(values = c("obs" = 16, "simu" = 17),
-                     labels = c("Mean Observed", "Median Simulated")) +
+                     labels = c("Observed Mean", "Simulated Mean")) +
   theme_pubr() +
   theme(legend.text = element_text(size = 16),
-                        axis.title = element_text(size = 16),
-                        axis.text = element_text(size = 14),
-                        legend.position.inside = c(0.5, 1))
+        axis.title = element_text(size = 16),
+        axis.text = element_text(size = 14),
+        legend.position = "none") # suppress the legend 
 
 hyme_nndist_interval
   
@@ -813,9 +813,9 @@ hyme_nndist_interval_ppt <- ggplot(data = combined_df2,
        color = "", 
        shape = "") +
   scale_color_manual(values = c("obs" = "#0077b6", "simu" = "#ea7317"),
-                     labels = c("Mean Observed", "Median Simulated")) +
+                     labels = c("Observed Mean", "Simulated Median")) +
   scale_shape_manual(values = c("obs" = 16, "simu" = 17),
-                     labels = c("Mean Observed", "Median Simulated")) +
+                     labels = c("Observed Mean", "Simulated Median")) +
   theme_pubr() +
   theme(legend.text = element_text(size = 24),
         axis.title = element_text(size = 24),

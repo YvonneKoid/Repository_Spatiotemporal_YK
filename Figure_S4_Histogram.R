@@ -1,4 +1,4 @@
-# SUPPLEMENTARY MATERIAL 
+# SUPPLEMENTARY FIGURE: FIG.S4
 # HISTOGRAM: abundance of infected cadavers against minimum time on substrate (day)
 
 # PACKAGES ----------------------------------------------------------------
@@ -8,9 +8,14 @@ library(tidyverse)
 library(colorspace)
 library(ggplot2)
 
-# IMPORT DATA SET: Monitorall.csv -----------------------------------------
+# -----GET WORKING DIRECTORY ---------------------------------------------------
+proj.path <- getwd()
 
-monitor.raw <- read.csv("Monitorall.csv", header = TRUE, as.is = FALSE)
+
+# -----IMPORT DATASET ----------------------------------------------------------
+# the "as.is" argument: listed out the data from data type class  
+monitor.raw <- read.csv(file.path(proj.path, "monitor_data.csv"), header = T, as.is = F)
+
 summary(monitor.raw)
 
 # PRESENCE FOR AT LEAST xx DAYS -------------------------------------------
