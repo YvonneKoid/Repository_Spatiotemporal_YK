@@ -45,7 +45,7 @@ hostOrder1 <- hostOrder |>
     percentage = n / sum(n) * 100,
     label = if_else(
       Host.order %in% main_orders,
-      paste0(n, " (", sprintf("%.1f", percentage), "%)"), # if true
+      paste0(n, " (", sprintf("%.2f", percentage), "%)"), # if true
       "" # if false, label nothing
     )
   )
@@ -61,7 +61,7 @@ others <- hostOrder1 |>
     percentage = sum(percentage)
   ) |>
   mutate(
-    label = paste0(n, " (", sprintf("%.1f", percentage), "%)")
+    label = paste0(n, " (", sprintf("%.2f", percentage), "%)")
   )
 
 others$label
@@ -87,6 +87,7 @@ hostOrder1 <-  hostOrder1 |>
             1.00)) # Position of the other labels
 
 hostOrder1
+
 
 
 
