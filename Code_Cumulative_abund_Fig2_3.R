@@ -1,9 +1,9 @@
-# FIGURE 2
+# FIGURE 2 AND FIGURE 3
 
 # Cadaver abundance per arthropod taxon across seven time points  
 # figure of stacked bar chart
-#------------------------------------------------------------------------------------------------------------------------------------
-# Load packages
+
+# load packages ---------------------------------------------------------------
 library(dplyr)
 library(tidyverse)
 library(ggplot2)
@@ -41,8 +41,8 @@ summary(d.selected)
 
 nrow(d.selected) # 388 =  total observation to be included in the analysis
 
-#------------------------------------------------------------------------------------------------------------
-d.change <- d.selected # assign to new name
+# -------- assign to new name--------------------------------------------------------------------------------
+d.change <- d.selected # new name
 
 # Select variables of interest and transform them into long format
 d.sorted <- d.change %>%

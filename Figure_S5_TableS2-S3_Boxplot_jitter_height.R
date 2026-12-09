@@ -1,4 +1,6 @@
-# SUPPLEMENTARY FIGURE: FIG. S5 + TABLE S2 + TABLE S3
+# SUPPLEMENT: FIGURE S5 
+# SUPPLEMENT: TABLE S2 + TABLE S3
+
 # BOXPLOT WITH JITTER
 
 # Data were pooled across three sampling quadrats
@@ -9,7 +11,7 @@
 # Cadaver's height treated as response variables
 
 
-# PACKAGES
+# PACKAGES --------------------------------------------------------------------
 library(lme4) # glmm
 library(emmeans) # pairwise comparison
 library(dplyr)

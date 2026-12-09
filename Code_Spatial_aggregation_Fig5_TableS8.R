@@ -1,9 +1,10 @@
 # SPATIAL DISTRIBUTION
 # FIGURE 5A, 5B, 5C
+# SUPPLEMENT : TABLE S8
 # data set were pooled across time
 
 
-# -----PACKAGES ----------------------------------------------------------------
+# ----- PACKAGES ----------------------------------------------------------------
 
 library(spatstat.geom) # sub-package from spatstat - for nearest neighbour distance
 library(dplyr)
@@ -16,11 +17,11 @@ library(flextable) # data table for export to words
 library(officer)
 library(broom)
 
-# -----GET WORKING DIRECTORY ---------------------------------------------------
+# ----- GET WORKING DIRECTORY ---------------------------------------------------
 proj.path <- getwd()
 
 
-# -----IMPORT DATASET ----------------------------------------------------------
+# ----- IMPORT DATASET ----------------------------------------------------------
 # the "as.is" argument: listed out the data from data type class  
 dist.raw <- read.csv(file.path(proj.path, "monitor_data.csv"), header = T, as.is = F)
 

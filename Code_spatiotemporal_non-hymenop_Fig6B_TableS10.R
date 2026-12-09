@@ -2,7 +2,8 @@
 # To assess whether the newly appeared non-Hymenop. cadavers occur closer to the existing ones
 # involve time points (temporal scale)
 
-# FIGURE 6B, 6D; Table S10
+# FIGURE 6B, 6D; 
+# SUPPLEMENT: Table S10
 
 #------- LOAD PACKAGES -----------------------------------------------------------------------------------
 library(spatstat.geom) # sub-package from spatstat - for nearest neighbour distance

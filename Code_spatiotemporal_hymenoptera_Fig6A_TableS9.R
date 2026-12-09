@@ -2,7 +2,8 @@
 # To assess whether the newly appeared Hymenop. cadavers occur closer to the existing ones
 # involve time points (temporal scale)
 
-# FIGURE 6A, 6C; TABLE S9
+# FIGURE 6A, 6C; 
+# SUPPLEMENT: TABLE S9
 
 # -----PACKAGES ----------------------------------------------------------------
 

@@ -1,4 +1,5 @@
-# SUPPLEMENTARY FIGURE: FIG.S4
+# SUPPLEMENT: FIGUR S4
+
 # HISTOGRAM: abundance of infected cadavers against minimum time on substrate (day)
 
 # PACKAGES ----------------------------------------------------------------

@@ -1,4 +1,5 @@
-# SUPPLEMENTARY FIGURES: FIG.S3:
+# SUPPLEMENT:FIGURE S3
+
 # Individual and percentage of total abundance of infected cadavers, categorized by host order. 
 # PIE CHART
 
@@ -87,7 +88,6 @@ hostOrder1 <-  hostOrder1 |>
             1.00)) # Position of the other labels
 
 hostOrder1
-
 
 
 
