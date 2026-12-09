@@ -2,7 +2,7 @@
 # To assess whether the newly appeared non-Hymenop. cadavers occur closer to the existing ones
 # involve time points (temporal scale)
 
-# FIGURE 6B, 6D
+# FIGURE 6B, 6D; Table S10
 
 #------- LOAD PACKAGES -----------------------------------------------------------------------------------
 library(spatstat.geom) # sub-package from spatstat - for nearest neighbour distance
@@ -677,7 +677,7 @@ print(meanNN_obs_nonhyme2)
 com_obs_sim <- bind_rows(meanNN_obs_nonhyme2, meanNN_sim)
 print(com_obs_sim)
 
-#------------------------------------------------------------------------------------------------------------------------
+
 #------------------------------------------------------------------------------------------------------------------------
 mc_pvalue1 <- function(null_values1, obs_value1) {
   (sum(null_values1 < obs_value1) + 1) / (length(null_values1) + 1)
@@ -757,7 +757,11 @@ pval2_nonhyme2 <- pval2_nonhyme %>% # combined with p-value
 
 pval2_nonhyme2
 
-#----------------------------------------------------------
+
+# ----------- SUPLEMENT: TABLE S10 ---------------------------------------------------
+
+# SAVE THE TABLE WITH SES, P-VALUE, AND DAY INTERVAL AS WORDS DOCUMENT
+
 library(flextable) # data table for export to words
 library(officer)
 
@@ -937,7 +941,7 @@ ggsave("combined.png", width = 30, height = 30, dpi = 300, unit = "cm")
 
 # Combine the panels and the legends externally in the inkscape program
 
-
+# ========= CODE END HERE ============================================================
 
 
 

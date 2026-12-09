@@ -45,8 +45,9 @@ dist.clean["z.scaled.cm"] <- dist.clean["z"]*10
 summary(dist.clean) # clean data!
 
 # each quadrat contains different number of individuals!
-summary(dist.clean$Quadrat) 
+summary(dist.clean$Quadrat)
 
+nrow(dist.clean)
 
 # -----HYEMNOPTERA: SPATIAL DISTRIBUTION (SNAPSHOT) ----------------------------
 
@@ -103,7 +104,7 @@ print(df_all_ant)
 # as data frame
 bind_ant <- do.call(what = "rbind", args = df_all_ant)
 
-# -----HYMENOPTERA OBSERVED MEAN NNDIST ----------------------------------------
+# -----SUPPLEMENT: TABLE S8 HYMENOPTERA OBSERVED MEAN NNDIST ----------------------------------------
 
 # calculate the observed mean and sd of nndist after combinding all quadrats
 obs.meanAnt <- sapply(bind_ant, function(x) c(mean = mean(x), sd = sd(x)))
@@ -329,6 +330,7 @@ bind.nonant <- do.call(what = "rbind", args = df_all_nonant)
 # calculate the mean and sd for non-Hyme (nndist)
 obs.meanNonant <- sapply(bind.nonant, function(x) c(mean = mean(x), sd = sd(x)))
 
+# -----SUPPLEMENT: TABLE S8 NON-HYMENOPTERA OBSERVED MEAN NNDIST ----------------------------------------
 print(obs.meanNonant)
 
 # extract the observed mean nndist for non-hymenop
@@ -759,6 +761,8 @@ c(mean = mean(meanNNDIST_df$meanNNDIST_sim),
 
 
 # -----CALCULATING THE P-VALUE -------------------------------------------------
+
+# -----SUPPLEMENT: TABLE S8 ----------------------------------------
 # observed mean nndist (cross hymen vs non-hyme)
 mean_obs
 
@@ -854,369 +858,6 @@ ggsave("threeHist.combined.png",
        dpi = 300)
 
 
-
-
-# --------------------CODE END HERE FOR MANUSCRIPT------------------------------
-
-
-# -----FOR PPT : ALL THREE HISTOGRAMS ------------------------------------------
-# ggplot histogram
-# assing the observed mean as blue
-blue.observed <- "#266ca9"
-grey4 <- "#b4b4b4"
-
-# HYMENOPTERA
-hist.ant_ppt <- ggplot(data = df.null.meanAnt, aes(x = nndist_valueAnt)) +
-  geom_histogram(binwidth = 0.025, color = grey4, fill = grey4) +
-  scale_y_continuous(name = "Frequency",
-                     limits = c(0, 100),
-                     breaks = seq(0, 100, by = 20),
-                     expand = expansion(mult = c(0, 0.01))) +
-  scale_x_continuous(limits = c(1.9, 7.0),
-                     breaks = seq(1.9, 7.0, by = 0.5),
-                     labels = function(x) x*10, # relabel the x-axis without changing the original data
-                     name = "") +
-  theme_pubr()
-
-
-hist.ant2_ppt <- hist.ant_ppt + 
-  geom_vline(xintercept = mean_antOBS, 
-             linetype = "dashed", 
-             color = blue.observed, 
-             linewidth = 1.5) +
-  geom_vline(xintercept = mean(df.null.meanAnt$nndist_valueAnt), 
-             linetype = "solid", 
-             color = "black", 
-             linewidth = 1.5) +
-  # add labels
-  annotate("text",
-           x = mean_antOBS,
-           y = 85, 
-           label = "Obs",
-           angle = 90,
-           vjust = -0.6, # adjust vertical justification
-           size = 9) +
-  annotate("text",
-           label = "*",
-           color = "red",
-           x = 2.2,
-           y = 85,
-           size = 10) +
-  annotate("text",
-           x = mean(df.null.meanAnt$nndist_valueAnt),
-           y = 85,
-           label = "Null",
-           angle = 90,
-           vjust = -0.6,
-           size = 9) +
-  theme(axis.title.y  = element_text(size = 30, margin = margin(r = 10)),
-        axis.text.y = element_text(size = 26),
-        axis.text.x = element_blank())
-
-print(hist.ant2_ppt)
-
-
-# NON-HYMENOPTERA
-hist.nonant_ppt <- ggplot(data = df_null_meanNonant, aes(x = nndist_valueNonant)) +
-  geom_histogram(binwidth = 0.03, colour = grey4, fill = grey4) +
-  scale_y_continuous(name = "Frequency",
-                     breaks = seq(0, 100, by = 20),
-                     limits = c(0, 100),
-                     expand = expansion(mult = c(0, 0.05))) +
-  scale_x_continuous(labels = function(x) x*10, # relabel the x-axis without changing the original data
-                     limits = c(1.9, 7.0),
-                     breaks = seq(1.9, 7.0, by = 0.5),
-                     name = "") +
-  theme_pubr()
-
-
-hist.nonant2_ppt <- hist.nonant_ppt + 
-  geom_vline(xintercept = mean_nonantOBS, 
-             linetype = "dashed", 
-             color = blue.observed, 
-             linewidth = 1.5) +
-  geom_vline(xintercept = mean(df_null_meanNonant$nndist_valueNonant), 
-             linetype = "solid", 
-             color = "black", 
-             linewidth = 1.5) +
-  # add labels
-  annotate("text",
-           x = mean_nonantOBS,
-           y = 85, 
-           label = "Obs",
-           angle = 90,
-           vjust = -0.6, # adjust vertical justification
-           size = 9) +
-  annotate("text",
-           x = 3.0,
-           y = 85,
-           color = "red",
-           size = 10,
-           label = "*") + # p< 0.003
-  annotate("text",
-           x = mean(df_null_meanNonant$nndist_valueNonant),
-           y = 85,
-           label = "Null",
-           angle = 90,
-           vjust = -0.6,
-           size = 9) +
-  theme(axis.title.y = element_text(size = 30, margin = margin(r = 10)),
-        axis.text.y = element_text(size = 26),
-        axis.text.x = element_blank())
-
-print(hist.nonant2_ppt)
-
-
-# HYMENOPTERA CROSSED NON-HYMENOPTERA
-hist.nonant3_ppt <- ggplot(data = meanNNDIST_df, aes(x = meanNNDIST_sim)) +
-  geom_histogram(binwidth = 0.025, colour = grey4, fill = grey4) +
-  scale_y_continuous(name = "Frequency",
-                     breaks = seq(0, 100, by = 20),
-                     limits = c(0, 100),
-                     expand = expansion(mult = c(0, 0.05))) +
-  scale_x_continuous(labels = function(x) x*10, # relabel the x-axis without changing the original data
-                     limits = c(1.9, 7.0),
-                     breaks = seq(1.9, 7.0, by = 0.5),
-                     name = "Mean Nearest Neighbour Distance (cm)") +
-  theme_pubr()
-
-
-hist.nonant4_ppt <- hist.nonant3_ppt + 
-  geom_vline(xintercept = mean(final_cross$nn_distance), 
-             linetype = "dashed", 
-             color = blue.observed, 
-             linewidth = 1.5) +
-  geom_vline(xintercept = mean(meanNNDIST_df$meanNNDIST_sim), 
-             linetype = "solid", 
-             color = "black", 
-             linewidth = 1.5) +
-  # add labels
-  annotate("text",
-           x = mean(final_cross$nn_distance) + 0.3,
-           y = 85, 
-           label = "Obs",
-           angle = 90,
-           vjust = -0.6, # adjust vertical justification
-           size = 9) +
-  annotate("text",
-           x = mean(meanNNDIST_df$meanNNDIST_sim),
-           y = 85,
-           label = "Null",
-           angle = 90,
-           vjust = -0.6,
-           size = 9) +
-  theme(axis.title = element_text(size = 30),
-        axis.title.y = element_text(margin = margin(r = 10)),
-        axis.title.x = element_text(margin = margin(t = 10)),
-        axis.text = element_text(size = 26))
-
-print(hist.nonant4_ppt)
-
-
-# MERGE ALL THREE DISTRIBUTION INTO ONE PANEL
-threeHist.combined_ppt <- ggarrange(hist.ant2_ppt, 
-                                hist.nonant2_ppt, 
-                                hist.nonant4_ppt, 
-                                ncol = 1, 
-                                nrow = 3,
-                                labels = "AUTO", 
-                                font.label = list(size = 24, 
-                                                  face = "bold")
-)
-
-print(threeHist.combined_ppt)
-
-ggsave("threeHist.combined_ppt.png", 
-       width = 40, 
-       height = 40, 
-       unit ="cm", 
-       dpi = 300)
-
-
-
-
-# -----HYMENOPTERA VS NON-HYMENOPTERA END HERE---------------------------------------------------
-#================================================================================================
-
-
-
-# OPTIONAL
-# NOT INCLUDED IN THE ANALYSES
-#--------------------------------------------------------------------------------------------------------------------------------------
-# COMBINED : HYMENOPTERA + NON-HYMENOPTERA
-#--------------------------------------------------------------------------------------------------------------------------------------
-# Calculated nearest neighbour distance for all the data points, SEPERATELY FOR ALL 3 PLOTS
-# NOTE: EACH QUADRAT CONTAINS DIFFERENT NUMBER OF INDIVIDUALS
-
-quadrat_names <- unique(dist.clean$Quadrat) # extract the unique quadrats (Total 3 quadrats)
-
-str(quadrat_names) # the quadrat is at factor level
-
-# CHANGE TO CHARACTER BECAUSE THE NAMEA OF THE QUADRATS ARE NOT FACTOR
-# ALSO TO AVOIDN ASSIGNING NUMBER E.G. Y =1, V=2, N= 3
-quadrat_names_label <- as.character(quadrat_names)
-print(quadrat_names_label)
-
-# to inspect the nn_dists for each quadrat
-nndist_list <- list()
-
-df_all_nndist <- list()
-
-#--------------------------------------------------------------------------------------------------------------------------------
-# loop through each plot
-
-for(a in seq_along(quadrat_names_label)) {
-  current_quadrat <- quadrat_names_label[a] # assign name of the current quadrat that I am working on; e.g. Y to Y 
-  
-  # subset the cadavers (data) from current plot, assign it into a new data frame name df
-  df <- subset(dist.clean, Quadrat == current_quadrat)
-  
-  # total number of rows for each df (total observation)
-  no.of.rows <- nrow(df)
-  
-  # compute nearest neighbour distance
-  nn_dists <- nndist(df$x, df$z, k = 1)
-  
-  # save the nndists for inspection
-  nndist_list[[current_quadrat]] <- nn_dists
-  
-  # create a new column name (nndistance) and then add to data frame of "current quadrat"
-  df_all_nndist[[current_quadrat]]<- data.frame(nndistance = nndist_list[[current_quadrat]]) 
-}
-
-
-print(df_all_nndist)
-
-# combine all data (from a list of 3) into a single data frame
-df_single <- do.call(what = rbind, args = df_all_nndist)
-print(df_single)
-
-
-# calculate the mean of the nndistance + sd
-obs.nndist.mean <- sapply(df_single, function(x) c(mean = mean(x), sd = sd(x)))
-
-print(obs.nndist.mean)
-
-obs.combined.mean <- obs.nndist.mean[1, ]
-
-#--------------------------------------------------------------------------------------------------------------
-# Crete a loop for randomization and computing the mean of mean of nearest neighbor distance.
-#--------------------------------------------------------------------------------------------------------------
-
-quadrat_names2 <- unique(dist.clean$Quadrat)
-str(quadrat_names2)
-
-# CHANGE TO CHARACTER BECAUSE THE NAMEA OF THE QUADRATS ARE NOT FACTOR
-# ALSO TO AVOIDN ASSIGNING NUMBER E.G. Y =1, V=2, N= 3
-quadrat_names_char <- as.character(quadrat_names2)
-
-# create a vector to store the simulated NND results for each "current_quadrat2"
-sim_list <- list()
-
-
-# 1000 times simulation
-nrep <- 1000
-
-# create an empty vector to store the results (simulated mean for 1000 times)
-null.mean <- vector(length = nrep)
-
-# need to calculate the same a the observed
-for(k in 1:nrep){
-  
-  for(i in seq_along(quadrat_names_char)) {
-    current_quadrat2 <- quadrat_names_char[i]
-    
-    # subset the data, to get the no. of individuals in current_quadrat2
-    simul.df <- subset(dist.clean, Quadrat == current_quadrat2)
-    
-    # count the number of rows (observation ) for each quadrat
-    n.points <- nrow(simul.df)
-    
-    
-    # simulate 1 time: random coordinates from the respective quadrat 
-    coordinates <- cbind(sample(x = 1:50, size = n.points, replace = TRUE),
-                         sample(x = 1:50, size = n.points, replace = TRUE))
-    
-    #store simulated coordinates in a list
-    sim_list[[current_quadrat2]] <- coordinates
-  }
-  
-  # calculate the nndist for each plot 
-  null.mean[k] <- mean(c(nndist(sim_list$Y, k=1), 
-                         nndist(sim_list$V, k=1), 
-                         nndist(sim_list$N, k=1)))
-}
-
-# print the simulated coordinates for each quadrat (Y, V, N)
-print(sim_list)
-
-
-
-# print the simulated mean of nndist for all quadrats (1000 simulated)
-print(null.mean) # should be 1000 simulated nndist values
-
-# calculate the mean of mean + se (combined)
-mm <- sapply(null.mean, mean)
-c(mean = mean(mm), se = sd(mm)/sqrt(length(mm)))
-
-#-----------------------------------------------------
-hist(null.mean) # distribution of the simulated mean
-
-#-----------------------------------------------------
-# calculate the p-value
-# one-tail test
-# aggregation: mean < null
-(sum(null.mean < obs.combined.mean) + 1)/ (1000 +1)
-#-----------------------------------------------------
-
-# create a new data frame to store the vector result
-df.null.mean <- data.frame(simulated_nndist = null.mean)
-
-# GGPLOT NULL AND OBSEVRED NNDIST -----------------------------------------
-
-# calculate the number of bins; square root of the total number of data set
-sqrt(nrow(df.null.mean)) # so it is about 32 bins
-
-# calculate the binwidth: range of data (max-min) divided by the number of bins
-(max(df.null.mean$simulated_nndist) - min(df.null.mean$simulated_nndist))/ sqrt(nrow(df.null.mean))
-
-
-
-# HISTOGRAM 1: COMBINE ALL
-all.histo <- ggplot(data = df.null.mean , aes(x = simulated_nndist)) +
-  geom_histogram(binwidth = 0.015, boundary = 1.9, color = grey4, fill = grey4) +
-  scale_y_continuous(name = "Frequency",
-                     limits = c(0, 100), 
-                     breaks = seq(0, 100, by = 20),
-                     expand = expansion(mult = c(0, 0.05))) +
-  scale_x_continuous(limits = c(1.9, 7.0),
-                     breaks = seq(1.9, 7.0, by = 0.5),
-                     labels = function(x) x*10, # relabel the x-axis without changing the original data
-                     name = "")
-
-all.histo2 <- all.histo + 
-  geom_vline(xintercept = obs.nndist.mean, linetype = "dashed", color = blue.observed, linewidth =0.8) +
-  geom_vline(xintercept = mean(df.null.mean$simulated_nndist), linetype = "solid", color ="black", linewidth = 0.8) +
-  # add labels
-  annotate("text",
-           x = obs.nndist.mean,
-           y = 85, 
-           label = "Obs",
-           angle = 90,
-           vjust = -0.6, # adjust vertical justification
-           size = 6) +
-  annotate("text",
-           x = mean(df.null.mean$simulated_nndist),
-           y = 85,
-           label = "Null",
-           angle = 90,
-           vjust = -0.6,
-           size = 6) +
-  theme_pubr() +
-  theme(axis.title = element_text(size = 24),
-        axis.text.y = element_text(size = 22),
-        axis.text.x = element_blank())
-
-print(all.histo2)
+# --------------------CODE END HERE FOR SPATIAL AGGREGATION ------------------------------
 
 

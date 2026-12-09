@@ -1,4 +1,4 @@
-# FIRGURE 4A & FIRGURE 4B
+# FIRGURE 4A & FIRGURE 4B ; TABLE S4 - S7
 
 # SURVIVAL ANALYSIS WITH INTERVAL CENSORED DATA
 # time-to-disappearance as the event 
@@ -21,8 +21,8 @@ library(styler) # for code formatting (for readability)
 proj.path <- getwd()
 
 
-# IMPORT DATA: "Monitorall.csv" -------------------------------------------
-monitor.raw <- read.csv(file.path(proj.path, "monitor_survival.csv"), header = TRUE, as.is = FALSE)
+# IMPORT DATA -----------------------------------------------------------------
+monitor.raw <- read.csv(file.path(proj.path, "monitor_data.csv"), header = TRUE, as.is = FALSE)
 
 summary(monitor.raw)
 
@@ -59,7 +59,7 @@ surv.obj <- Surv(time = dis.compare$E_disappear,
 print(surv.obj) # a list (matrix) of survival range
 
 
-# KAPLAN-MEIER-LIKE SURVIVAL CURVE : OBSERVED DATA ------------------------
+# KAPLAN-MEIER-LIKE SURVIVAL CURVE : OBSERVED DATA -----------------------------------------
 
 # This step allows us to see the survival curves from raw/observed data
 # Non-parametric with no assumption of distribution
@@ -69,8 +69,8 @@ print(surv.obj) # a list (matrix) of survival range
 # Fit and compute the survival estimates using Turnbull's estimator
 fit.a <- survfit(surv.obj ~ Host.order, data = dis.compare)
 
-# OPTIONAL
-# FOUND IN SUPPLEMENTRY: TABLE S2
+# --- OPTIONAL:FOUND IN SUPPLEMENTRY: TABLE S4 --------------------------------------------
+
 # compute average survival time up to 298 day (time limit)
 print(fit.a, print.rmean = TRUE, rmean = 298) # the last survey time point is day 298
 
@@ -109,7 +109,7 @@ print(df.smooth.ant)
 
 
 # EXTRACT SURVIVAL ESTIMATES FOR NON-HYMENOPTERA (700 days) ------------------------------
--
+
 smooth.nonant <- summary(smooth.fit, newdata = data.frame(Host.order = "Non-Hymenoptera"), 
                          type = "survival",
                          t = seq(1, 700, by = 1)) # extract survival estimates up to 700 days
@@ -157,11 +157,11 @@ surv.plot.bind <- ggplot() +
 
 
 
-km.smooth.plot <- surv.plot.bind + theme(legend.position = c(0.85, 0.92),
-                                         axis.title = element_text(size = 24),
-                                         axis.text = element_text(size = 22),
-                                         legend.text = element_text(size = 22),
-                                         legend.title = element_text(size = 24),
+km.smooth.plot <- surv.plot.bind + theme(legend.position = c(0.80, 0.92),
+                                         axis.title = element_text(size = 20),
+                                         axis.text = element_text(size = 18),
+                                         legend.text = element_text(size = 18),
+                                         legend.title = element_text(size = 20),
                                          axis.title.x = element_text(margin = margin(t = 8)), # add space below the x-axis title
                                          axis.title.y = element_text(margin = margin(r = 8))) + # add space to the left of the y-axis title
   scale_y_continuous(limits = c(0, 1.0),
@@ -219,13 +219,16 @@ inter1 <- flexsurvreg(surv.obj ~ Host.order*log(Height.cm),
 # use dredge function check for best fitted model
 dredge_full <- dredge(inter1)
 
-# SUPPLEMENT: TABLE SXX
+
+# ---- SUPPLEMENT TABLE S5: Model selection table ranked by AIC -----------------------
+# Weibull AFT
+
 print(dredge_full)
 
 # IMPORTANT NOTE: the output is not very clear 
 # SOLUTION: NEED TO EXTRACT THE RESULT FOR EACH FITTED MODEL (FROM DREDGE)
 
-#--------------------------------------------------------------------------------
+#----------------------------------------------------------------------------------------
 
 # it seems like model 4 and model 8 are equally important 
 # extract model summary for each fitted model
@@ -257,7 +260,7 @@ model3 <- get.models(dredge_full, subset = 5)[[1]]
 print(model3)
 
 
-# based on parsimonous rule
+# based on parsimonious rule
 # model 4(without an interaction term) was chosen as the best fitting model
 
 
@@ -267,6 +270,8 @@ without_inter1 <- flexsurvreg(surv.obj ~ Host.order + log(Height.cm),
                       dist = "weibull", 
                       data = dis.compare)
 print(without_inter1)
+
+# ----SUPPLEMENT: TABLE S6 ---------------------------------------------------------------------
 flexsurv::tidy(without_inter1) # this will be used to plot Figure 4B
 
 
@@ -366,6 +371,9 @@ newdat_nonhyme <- data.frame(Host.order = "Non-Hymenoptera", # comparison group
 
 #--------------------------------------------------------------------------------------------------------------------
 # Calculate median survival time with 95% CI
+
+
+# ----- SUPPLEMENT:TABLE S7 -----------------------------------------------------
 # Hymenoptera
 median_hymeno <- summary(without_inter1,
                          newdata = newdat_hyme,
@@ -526,11 +534,11 @@ median_survival_CI <- ggplot() +
 
 median_survival_CI2 <- median_survival_CI + 
   theme(
-    legend.position = c(0.85, 0.92),
-    legend.text = element_text(size = 22),
-    legend.title = element_text(size = 24),
-    axis.title = element_text(size = 24),
-    axis.text = element_text(size = 22),
+    legend.position = c(0.80, 0.92),
+    legend.text = element_text(size = 18),
+    legend.title = element_text(size = 20),
+    axis.title = element_text(size = 20),
+    axis.text = element_text(size = 18),
     axis.title.x = element_text(margin = margin(t = 10)),
     axis.title.y = element_text(margin = margin(r = 10))) +
   scale_y_continuous(
@@ -553,9 +561,11 @@ combined_km_pred <- ggarrange(km.smooth.plot, median_survival_CI2,
                                labels = "AUTO", 
                                font.label = list(size = 24, face = "bold"))
 
-# figure 4a and 4b
-ggsave("combined_km_pred.png", width = 60, height = 30, units = "cm", dpi = 300)
 
+# FIGURE 4A AND 4B
+
+ggsave(filename = "combined_km_pred_updated3.png", combined_km_pred, width = 40, height = 20, units = "cm", dpi = 300)
+# ggsave("combined_km_pred.png", width = 60, height = 30, units = "cm", dpi = 300)
 
 #===== CODE END HERE =======================================================================================
 

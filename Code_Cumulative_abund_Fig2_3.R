@@ -1,4 +1,5 @@
 # FIGURE 2
+
 # Cadaver abundance per arthropod taxon across seven time points  
 # figure of stacked bar chart
 #------------------------------------------------------------------------------------------------------------------------------------
@@ -17,17 +18,28 @@ proj.path <- getwd()
 # -----IMPORT DATASET ----------------------------------------------------------
 # the "as.is" argument: listed out the data from data type class  
 d.raw <- read.csv(file.path(proj.path, "monitor_data.csv"), header = T, as.is = F)
-print(d.raw)
+
+summary(d.raw)
+nrow(d.raw) # 425 observations
 
 # check the number of records for each taxa group
 table(d.raw$Host)
 
+# record that is non-entomopathogenic fungus (not epf), will be excluded from all the analyses
+# there are 8 records of non-epf samples
+# total observation - non-epf samples
+425 - 8 
+
+# ABSTACT OF THE PAPER: 417 individuals were observed across 7 time points
+
 # select the variable of interest
 d.selected <-  d.raw %>%
   select(ID, Host.order, Day1, Day7, Day14, Day30, Day90, Day270, Day298) %>% 
-  filter(Host.order != "not epf", Host.order != "unknown")
+  filter(Host.order != "not epf", Host.order != "unknown") # remove the unknown from analysis
 
 summary(d.selected)
+
+nrow(d.selected) # 388 =  total observation to be included in the analysis
 
 #------------------------------------------------------------------------------------------------------------
 d.change <- d.selected # assign to new name
@@ -38,11 +50,18 @@ d.sorted <- d.change %>%
                names_to = "Day", 
                values_to = "Presence")
 
-print(d.sorted, n =2716)
 
-table(d.sorted$Presence)
-str(d.sorted)
+# the NA in the column Presence means an "empty slot" before the new, particular cadaver appear
+# should excluded from the total observation
+print(d.sorted, n =2716) # 2716 observations
+
+
+table(d.sorted$Presence) # 1760, excluding the NA
+
+sum(is.na(d.sorted$Presence)) # total NA
+
 summary(d.sorted)
+
 table(d.sorted$Host.order)
 
 #------------------------------------------------------------------------------------------------------------------------------------
@@ -64,7 +83,7 @@ total_count <- d.transformed1 %>%
   group_by(Day) %>% 
   summarise(total_count = sum(Count), sd = sd(Count))
 
-# calculate the numbe rof individuals of Hemiptera at each time point
+# calculate the number of individuals of Hemiptera at each time point
 d.transformed1 %>% 
   filter(Host.order == "Hemiptera") %>% 
   group_by(Day) %>% 
@@ -148,8 +167,13 @@ raw.long <- raw.clean %>%
                values_to = "Status") %>% 
   filter(Status != "no") # remove cells that contain status = no
 
+print(raw.long)
 
 colnames(raw.long) # check the column names
+
+# ABSTACT OF THE PAPER: This is the total observations across 7 time points
+nrow(raw.long) # number of row
+
 table(raw.long$Status)
 table(raw.long$Host.order)
 

@@ -26,7 +26,7 @@ proj.path <- getwd()
 
 
 # IMPORT DATA: "Monitorall.csv" -------------------------------------------
-monitor.raw <- read.csv(file.path(proj.path, "monitor_survival.csv"), header = TRUE, as.is = FALSE)
+monitor.raw <- read.csv(file.path(proj.path, "monitor_data.csv"), header = TRUE, as.is = FALSE)
 
 summary(monitor.raw)
 
