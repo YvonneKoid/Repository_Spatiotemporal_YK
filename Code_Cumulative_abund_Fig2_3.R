@@ -1,4 +1,4 @@
-# FIGURE 2 AND FIGURE 3
+# FIGURE 2 AND FIGURE 3 
 
 # Cadaver abundance per arthropod taxon across seven time points  
 # figure of stacked bar chart
